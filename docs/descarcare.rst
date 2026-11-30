@@ -6,7 +6,7 @@ Fișierul ISO conține sistemul Linux Mint și instalatorul. Nu este o aplicați
 Alegeți versiunea și ediția
 ---------------------------
 
-Accesați `pagina de descărcare Linux Mint <https://linuxmint.com/download.php>`_. Alegeți o versiune stabilă, aflată în perioada de suport, și ediția aleasă conform :doc:`alegere`. Dacă nu doriți să testați o versiune în dezvoltare, evitați imaginile marcate BETA.
+Accesați `pagina de descărcare Linux Mint <https://linux-mint.ro/download/>`_. Alegeți o versiune stabilă, aflată în perioada de suport, și ediția aleasă conform :doc:`alegere`. Dacă nu doriți să testați o versiune în dezvoltare, evitați imaginile marcate BETA.
 
 În lista de servere de descărcare (mirrors), alegeți un server apropiat. Descărcarea directă prin HTTPS este cea mai simplă pentru începători. Dacă utilizați un client BitTorrent, folosiți fișierul torrent oferit de pagina oficială.
 
