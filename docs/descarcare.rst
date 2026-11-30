@@ -4,7 +4,7 @@ Descărcarea imaginii ISO
 Imaginea ISO este un fișier care conține sistemul de operare Linux Mint și programul de instalare. Acest fișier nu se instalează ca o aplicație Windows și nu trebuie dezarhivat pentru a crea un stick USB de instalare.
 
 Alegerea versiunii și a ediției
-------------------------------
+-------------------------------
 
 Accesați `pagina de descărcare Linux Mint <https://linux-mint.ro/download/>`_.
 
@@ -19,7 +19,7 @@ Dacă preferați descărcarea prin BitTorrent, utilizați fișierul torrent disp
 Pentru Linux Mint Debian Edition (LMDE), utilizați pagina oficială de descărcare indicată în :doc:`ghidul dedicat LMDE <lmde>`. Directorul ``stable`` de pe serverele de descărcare conține imaginile ISO ale edițiilor Linux Mint bazate pe Ubuntu, nu imaginile LMDE.
 
 Identificarea imaginii ISO
--------------------------
+--------------------------
 
 Numele imaginii ISO conține informații despre versiunea, ediția și arhitectura sistemului de operare.
 
@@ -42,7 +42,7 @@ Numele fișierului poate fi diferit în funcție de versiunea și ediția descă
 Așteptați finalizarea descărcării înainte de a continua. Dacă browserul indică faptul că descărcarea este încă în curs, fișierul nu este pregătit pentru utilizare.
 
 Descărcarea fișierelor de verificare
------------------------------------
+------------------------------------
 
 Pe lângă imaginea ISO, este recomandat să descărcați și cele două fișiere necesare verificării integrității și autenticității acesteia.
 
@@ -73,6 +73,6 @@ Lista completă a serverelor de descărcare pentru edițiile Linux Mint bazate p
 Ce urmează?
 -----------
 
-După finalizarea descărcării, verificați integritatea și autenticitatea imaginii ISO înainte de a o utiliza pentru instalarea sistemului de operare.
+După finalizarea descărcării, verificați integritatea și autenticității imaginii ISO înainte de a o utiliza pentru instalarea sistemului de operare.
 
 Continuați cu :doc:`verificarea imaginii ISO <verificare>`, apoi cu :doc:`crearea stickului USB de instalare <usb>`.
