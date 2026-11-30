@@ -11,6 +11,19 @@ html_title = 'Documentație'
 html_baseurl = 'https://docs.linux-mint.ro/'
 html_static_path = ['_static']
 html_css_files = ['custom.css']
+templates_path = ['_templates']
+html_sidebars = {
+    '**': [
+        'sidebar/brand.html',
+        'sidebar/community.html',
+        'sidebar/search.html',
+        'sidebar/scroll-start.html',
+        'sidebar/navigation.html',
+        'sidebar/ethical-ads.html',
+        'sidebar/scroll-end.html',
+        'sidebar/variant-selector.html',
+    ]
+}
 html_logo = 'https://linux-mint.ro/wp-content/uploads/2022/01/layer3.png'
 html_favicon = '_static/favicon.ico'
 html_show_sphinx = False
