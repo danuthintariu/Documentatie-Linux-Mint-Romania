@@ -1,4 +1,16 @@
+/* Sidebar logo */
+.sidebar-logo {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Sidebar title */
 .sidebar-brand-text {
     white-space: pre-line;
     text-align: center;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1.3;
 }
