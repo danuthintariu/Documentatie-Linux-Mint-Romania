@@ -12,7 +12,7 @@ html_baseurl = 'https://docs.linux-mint.ro/'
 html_static_path = ['_static']
 html_css_files = ['custom.css']
 html_logo = '_static/logo.svg'
-html_favicon = '_static/logo.svg'
+html_favicon = '_static/favicon.ico'
 html_show_sphinx = False
 html_theme_options = {
     'light_css_variables': {'color-brand-primary': '#276b42', 'color-brand-content': '#276b42'},
