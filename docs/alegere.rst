@@ -1,7 +1,7 @@
 Alegerea ediției Linux Mint
 ===========================
 
-Linux Mint este disponibil cu mai multe interfețe desktop. Alegerea interfeței schimbă modul în care lucrați cu ferestrele, meniurile și setările, nu tipul documentelor pe care le puteți deschide.
+Linux Mint este o distribuție Linux: un sistem de operare complet, care include aplicații și instrumente pentru utilizarea zilnică. Este disponibil în mai multe ediții. Diferența principală dintre Cinnamon, MATE și Xfce este mediul desktop, adică interfața pe care o vedeți după pornire: meniul, panoul cu aplicații și ferestrele. Toate trei folosesc aceeași bază de sistem și permit instalarea majorității acelorași aplicații.
 
 Cinnamon – alegerea obișnuită
 -----------------------------
@@ -47,5 +47,10 @@ Cum decideți
 Pentru utilizarea zilnică, alegeți Cinnamon dacă nu aveți o preferință. Încercați Xfce dacă aveți resurse limitate, iar MATE dacă preferați organizarea clasică. Aplicațiile precum Firefox, LibreOffice și VLC pot fi instalate în toate cele trei ediții.
 
 Pentru o alegere practică, porniți ediția de pe stick conform :doc:`usb` și testați afișajul, sunetul, rețeaua și reacția interfeței. O sesiune de pe USB poate fi mai lentă decât un sistem instalat pe SSD. Nu este necesar să instalați toate edițiile pentru a le compara.
+
+Arhitectura calculatorului
+--------------------------
+
+Edițiile standard începând cu Linux Mint 20 sunt disponibile numai pentru procesoare x86 pe 64 de biți (Intel sau AMD). Un Windows instalat pe 32 de biți nu înseamnă neapărat că procesorul este pe 32 de biți. Verificați tipul procesorului conform :doc:`pregatire`. Imaginile standard nu sunt destinate procesoarelor ARM, inclusiv Apple Silicon. Dacă aveți hardware foarte vechi sau foarte nou, încercați mai întâi sesiunea live. Pentru un procesor exclusiv pe 32 de biți nu instalați o versiune Mint ieșită din suport doar pentru compatibilitate.
 
 După alegere, continuați cu :doc:`pregatire`.

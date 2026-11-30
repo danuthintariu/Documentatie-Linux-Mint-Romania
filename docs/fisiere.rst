@@ -22,6 +22,17 @@ Pentru informații despre spațiu și partiții folosiți::
 
 Prima comandă arată spațiul pe volumele montate, a doua identifică sistemele de fișiere și punctele de montare. Nu formatați o unitate dacă nu recunoașteți conținutul sau dacă doriți să recuperați date de pe ea.
 
+Cum sunt organizate directoarele Linux
+--------------------------------------
+
+Spre deosebire de Windows, unde unitățile sunt adesea C: și D:, Linux prezintă un singur arbore de directoare pornind de la ``/``. De exemplu:
+
+* ``/home/alex`` este directorul personal al utilizatorului alex (numele este un exemplu).
+* ``/etc`` conține multe dintre configurările sistemului.
+* ``/media/alex`` poate conține punctele de montare ale dispozitivelor externe accesate de alex.
+
+Pentru uz zilnic lucrați în directorul personal. Nu ștergeți fișiere din directoarele de sistem pentru a elibera spațiu. Linux face diferența între litere mari și mici pe sistemele de fișiere precum ext4: ``Raport.txt`` și ``raport.txt`` pot fi fișiere distincte.
+
 Permisiuni
 ----------
 

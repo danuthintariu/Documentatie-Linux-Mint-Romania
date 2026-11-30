@@ -24,6 +24,13 @@ Dacă nu apare niciun driver suplimentar și dispozitivele funcționează, nu tr
 
    Mesaj de lipsă a conexiunii la internet în Managerul de drivere.
 
+Instalarea fără internet
+------------------------
+
+Dacă Managerul de drivere cere o sursă offline, introduceți stickul folosit la instalare. Așteptați să apară în managerul de fișiere și confirmați în Managerul de drivere. Pot fi disponibile unele drivere incluse în mediul de instalare. Nu toate driverele există pe stick; în acest caz folosiți o conexiune prin cablu sau partajarea prin USB a internetului de pe telefon.
+
+Pentru o placă NVIDIA, evitați instalatoarele .run descărcate la întâmplare. Folosiți Managerul de drivere, iar dacă ecranul nu pornește, consultați opțiunile temporare din :doc:`usb`.
+
 Identificarea unui dispozitiv problematic
 -----------------------------------------
 

@@ -1,7 +1,9 @@
 Linux Mint în limba română
 ==========================
 
-Bun venit! Acest ghid independent este destinat persoanelor care vor să instaleze, configureze și folosească Linux Mint. Începeți cu alegerea ediției sau căutați o soluție folosind câmpul de căutare.
+Bun venit! Linux Mint este un sistem de operare gratuit, pe care îl puteți folosi în locul Windows sau alături de acesta. Cu el puteți naviga pe internet, lucra cu documente, viziona filme și instala aplicații. Nu este necesar să aveți experiență cu Linux.
+
+Dacă nu ați mai folosit Linux Mint, parcurgeți secțiunea **Primii pași** în ordine. Veți afla ce ediție să alegeți, cum să pregătiți calculatorul și cum să încercați sistemul de pe un stick USB înainte de instalare. Dacă îl aveți deja instalat, alegeți ghidul potrivit din cuprins sau folosiți căutarea.
 
 .. note::
 

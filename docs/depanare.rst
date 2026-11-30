@@ -10,6 +10,24 @@ Scoateți stickul de instalare și dispozitivele externe inutile. Verificați me
 
 Dacă sistemul nu pornește deloc, porniți de pe stick conform :doc:`usb`. Verificați dacă datele sunt accesibile și salvați-le separat înaintea operațiunilor de reparare. Dacă aveți un instantaneu, consultați :doc:`timeshift`. Nu confirmați repararea partițiilor sau instalarea unui sistem nou dacă nu sunteți sigur care este discul corect.
 
+UEFI pornește direct Windows
+----------------------------
+
+Porniți din meniul temporar al calculatorului și căutați intrarea ``ubuntu`` sau Linux Mint. Pe un sistem UEFI, comanda ``sudo efibootmgr`` executată în sesiunea live pornită în UEFI afișează intrările și ordinea de pornire (BootOrder). Este o verificare, nu modifică ordinea. Dacă intrarea corectă funcționează, puteți schimba ordinea din setările UEFI ale calculatorului, punând Linux Mint înainte de Windows Boot Manager. Nu ștergeți intrări. Dacă intrarea lipsește, publicați rezultatul comenzii pe forum înainte de a încerca reinstalarea încărcătorului de pornire.
+
+Eroare Secure Boot Violation
+----------------------------
+
+.. figure:: images/secureboot-violation.jpg
+   :alt: Exemplu de mesaj Secure Boot Violation
+   :align: center
+
+   Mesajul poate diferi în funcție de producător.
+
+Secure Boot verifică semnăturile componentelor de pornire. Dacă sistemul nu pornește, notați eroarea și verificați dacă apare înainte sau după instalare. Verificați mai întâi ISO și încercați un mediu de instalare actual, verificat. Un driver suplimentar poate necesita înregistrarea unei chei MOK. Dacă luați în calcul dezactivarea Secure Boot în UEFI, verificați efectele asupra Windows și salvați cheia de recuperare BitLocker înainte de modificare. Nu dezactivați protecția ca pas implicit și nu reinstalați fără copii de rezervă.
+
+Dacă meniul GRUB este ascuns, pe multe calculatoare poate fi afișat ținând apăsată tasta Shift în modul BIOS sau apăsând repetat Esc imediat după ecranul firmware în UEFI. Din Advanced options puteți alege un nucleu anterior sau Recovery mode, dacă este disponibil. Nu folosiți opțiuni de reparare pe care nu le înțelegeți.
+
 Dacă sistemul pornește, dar o funcție nu lucrează
 -------------------------------------------------
 

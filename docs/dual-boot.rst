@@ -24,6 +24,8 @@ Pentru un disc separat destinat Linux Mint, nu este necesară reducerea volumulu
 
 Dacă Windows nu permite reducerea suficientă, opriți-vă. Nu utilizați programe de partiționare care promit să ocolească restricțiile unui volum criptat.
 
+Exemplu: pe un SSD de 500 GB cu Windows instalat, dacă Gestionare discuri permite reducerea volumului cu aproximativ 100 GB, lăsați acea zonă nealocată. Nu presupuneți că tot spațiul liber afișat în C: poate fi micșorat; fișierele de sistem și criptarea pot limita operațiunea. Verificați copia de rezervă și pornirea Windows după reducere, înainte de a începe instalarea Linux Mint.
+
 3. Opriți complet Windows
 -------------------------
 
@@ -39,6 +41,8 @@ Porniți stickul conform :doc:`usb` și deschideți instalatorul. La alegerea ti
 .. warning::
 
    Nu selectați Erase disk and install Linux Mint. Această opțiune șterge discul selectat, inclusiv Windows dacă se află pe acesta. Dacă instalatorul nu identifică Windows sau nu oferă o alegere clară, anulați și cereți ajutor pe forum. Nu încercați partiționarea manuală fără identificarea sigură a tuturor partițiilor.
+
+Dacă opțiunea automată nu apare, partiționarea manuală este posibilă doar după identificarea sigură a zonei nealocate și a partiției EFI existente. În acest caz consultați explicațiile din :doc:`instalare`. Partiția rădăcină ext4 trebuie creată în spațiul destinat Linux Mint; partiția EFI Windows se poate reutiliza fără formatare. Nu formatați partițiile NTFS, de recuperare sau EFI existente.
 
 Continuați cu configurarea contului și finalizarea conform :doc:`instalare`.
 

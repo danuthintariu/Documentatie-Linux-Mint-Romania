@@ -8,7 +8,7 @@ Ghidurile sunt redactate pentru edițiile Linux Mint bazate pe Ubuntu. Capturile
 Proveniența capturilor
 ----------------------
 
-Imaginile sunt copiate local din repository-ul oficial Linux Mint Installation Guide, la revizia ``c449cdc864a398df1d6e20d28764fc73bb5b4654``. README-ul acelui proiect declară capturile sub licența `CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0/>`_. Capturile nu sunt descărcate la afișarea site-ului sau la generarea documentației. Licența CC0 nu se aplică automat textului oficial, publicat sub CC BY-ND 4.0.
+Imaginile sunt copiate local din repository-ul oficial Linux Mint Installation Guide, la revizia ``c449cdc864a398df1d6e20d28764fc73bb5b4654``. README-ul acelui proiect declară capturile sub licența `CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0/>`_. Capturile explicative din directorul ``docs/images`` sunt locale și nu sunt descărcate la generarea documentației. Logo-ul comunității este un element de identitate vizuală separat. Licența CC0 nu se aplică automat textului oficial, publicat sub CC BY-ND 4.0.
 
 Referințe tehnice pentru verificare editorială
 ----------------------------------------------
@@ -21,5 +21,13 @@ Sursele de mai jos sunt păstrate pentru verificare și actualizare de către ed
 * `Traseele de actualizare <https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade.html>`_
 * `Actualizarea majoră de la 21.3 la 22 <https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-22.html>`_
 * `Anunțul actualizării la 22.3 <https://blog.linuxmint.com/?p=4980>`_
+
+* `Cerințe de sistem Linux Mint <https://linuxmint.com/faq.php>`_
+* `Ghid oficial de instalare (ediții, USB, pornire, instalare și partiționare) <https://linuxmint-installation-guide.readthedocs.io/en/latest/>`_
+* `Ghid oficial de utilizare (drivere, Snap, Bluetooth și GRUB) <https://linuxmint-user-guide.readthedocs.io/en/latest/>`_
+* `Documentația GnuPG <https://gnupg.org/documentation/>`_
+* `Notele versiunii Linux Mint 22.3 <https://linuxmint.com/rel_zena.php>`_
+
+Pentru ghidurile practice care nu au un articol oficial echivalent, explicațiile sunt redactate ca material comunitar și trebuie actualizate în funcție de versiune. Denumirile în română din text sunt explicații ale funcțiilor; denumirea exactă din interfață poate varia în funcție de ediție și traducere.
 
 Textele sunt originale, nu traduceri ale ghidurilor oficiale. Dacă observați o eroare, consultați :doc:`contribuie`.

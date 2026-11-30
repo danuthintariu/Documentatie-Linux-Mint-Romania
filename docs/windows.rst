@@ -31,6 +31,11 @@ Verificați aplicațiile necesare
 
 Acestea sunt exemple, nu înlocuitori identici pentru orice aplicație Windows. Pentru programe profesionale, verificați compatibilitatea fișierelor, licențelor, perifericelor și extensiilor înainte de migrare. Un document care se deschide nu este automat identic la imprimare sau la export.
 
+Încercați înainte să renunțați la Windows
+-----------------------------------------
+
+Faceți o listă a programelor și dispozitivelor folosite zilnic, apoi testați-le pe Linux Mint în sesiunea live, unde este posibil, sau într-o instalare de test. Unele servicii sunt accesibile direct din browser. Pentru documente Office complexe, testați o copie, nu originalul. Verificați și jocurile, imprimanta, VPN-ul de serviciu și aplicațiile pentru semnături digitale. Dacă există o dependență importantă fără alternativă, păstrați Windows până găsiți o soluție verificată.
+
 Transferați datele
 ------------------
 

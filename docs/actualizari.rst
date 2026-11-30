@@ -14,6 +14,15 @@ Folosirea Managerului de actualizări
 
 Configurați în prealabil :doc:`timeshift`, mai ales înainte de actualizări importante. Actualizările de securitate merită aplicate regulat, chiar dacă sistemul funcționează aparent fără probleme.
 
+Ce actualizați și când reporniți
+--------------------------------
+
+Actualizările de securitate repară vulnerabilități, cele ale aplicațiilor pot corecta erori și cele ale nucleului (kernel) pot îmbunătăți securitatea și compatibilitatea hardware. Nucleul este componenta care comunică între sistem și hardware. Echipa Linux Mint recomandă aplicarea actualizărilor disponibile împreună cu instantanee de sistem configurate.
+
+Un nucleu nou se instalează de obicei alături de cel vechi. Veți folosi noua versiune după repornire. Dacă un driver nu mai funcționează, puteți selecta un nucleu anterior din meniul GRUB. Pentru a vedea nucleul utilizat în prezent, deschideți Terminal din meniu și executați ``uname -r``. Nu instalați o serie mai nouă de nucleu la întâmplare. Pentru drivere suplimentare care folosesc DKMS, ``dkms status`` poate arăta dacă modulul este instalat pentru nucleul respectiv.
+
+În preferințele Managerului de actualizări puteți configura verificarea sau instalarea automată, dacă versiunea o permite. Păstrați instantanee și verificați periodic dacă actualizările s-au instalat.
+
 Actualizările din terminal
 --------------------------
 
@@ -24,7 +33,9 @@ Interfața grafică este suficientă pentru majoritatea utilizatorilor. Dacă pr
 
 Prima comandă actualizează catalogul pachetelor, nu aplicațiile. A doua afișează lista pachetelor care vor fi actualizate. Citiți lista înainte de confirmare. La introducerea parolei pentru sudo nu apar caractere pe ecran; este normal.
 
-Pentru aplicațiile Flatpak instalate, actualizarea se poate face separat cu ``flatpak update``. Unele versiuni ale managerului integrează și aceste actualizări.
+Pentru aplicațiile Flatpak instalate, actualizarea se poate face separat cu ``flatpak update``. Unele versiuni ale Managerului de actualizări integrează și aceste actualizări.
+
+Dacă preferați instrumentul specific Linux Mint, comanda ``mintupdate-cli list`` listează actualizările, iar ``mintupdate-cli -h`` explică opțiunile. Pentru începători, interfața grafică rămâne metoda recomandată.
 
 Dacă o actualizare nu reușește
 ------------------------------

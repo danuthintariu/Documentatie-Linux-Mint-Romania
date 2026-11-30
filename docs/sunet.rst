@@ -13,7 +13,12 @@ Redați un fișier audio local și urmăriți dacă indicatorul de nivel reacți
 Microfonul
 ----------
 
-În fila Input (Intrare) selectați microfonul dorit, vorbiți și observați indicatorul de nivel. Verificați comutatorul fizic al microfonului și permisiunile aplicației. Pentru un headset Bluetooth, profilul folosit pentru conversații poate avea altă calitate decât profilul de redare muzicală.
+În fila Input (Intrare) selectați microfonul dorit, vorbiți și observați indicatorul de nivel. Verificați comutatorul fizic al microfonului și permisiunile aplicației. Pentru căști Bluetooth, profilul folosit pentru conversații poate avea altă calitate decât profilul de redare muzicală.
+
+Căști Bluetooth și sunet HDMI
+-----------------------------
+
+Pentru căști Bluetooth, deschideți managerul Bluetooth, porniți căștile în modul de asociere, selectați dispozitivul și confirmați conectarea. În setările de sunet, selectați căștile drept ieșire. Profilul de redare stereo oferă în general o calitate mai bună decât profilul de conversație, dar poate să nu permită folosirea microfonului. Dacă Bluetooth nu apare, verificați modul avion și rezultatul comenzii ``rfkill list``. Pentru HDMI, alegeți ieșirea corespunzătoare monitorului sau televizorului și verificați volumul și pe acesta.
 
 Identificați dispozitivele
 --------------------------

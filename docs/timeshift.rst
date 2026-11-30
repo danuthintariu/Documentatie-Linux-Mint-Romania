@@ -40,6 +40,8 @@ Alegeți o frecvență rezonabilă, de exemplu zilnic cu păstrarea a trei insta
 
    Alegerea frecvenței și numărului de instantanee păstrate.
 
+Puteți folosi instantanee automate zilnice și la pornire, dacă spațiul permite. Păstrați și un instantaneu realizat manual înainte de o schimbare majoră. În cazul RSYNC, instantaneele ulterioare pot economisi spațiu prin partajarea fișierelor neschimbate; nu calculați spațiul doar înmulțind dimensiunea primului instantaneu. Verificați periodic spațiul disponibil și folosiți interfața Timeshift pentru eliminarea instantaneelor vechi.
+
 4. Creați primul instantaneu
 ----------------------------
 

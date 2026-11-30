@@ -10,6 +10,8 @@ Verificați dacă Wi-Fi este activat în pictograma de rețea și dacă modul av
 
 Testați aceeași rețea cu un telefon. Dacă nici telefonul nu funcționează, verificați routerul și serviciul de internet. Dacă telefonul funcționează, încercați conectarea Linux Mint la o altă rețea, de exemplu hotspotul telefonului.
 
+Dacă problema apare numai pe o rețea, verificați dacă acea rețea cere autentificare suplimentară printr-o pagină web, de exemplu la hotel. Deschideți browserul și verificați dacă apare o pagină de autentificare. Pe o rețea proprie, încercați să vă apropiați de router și să testați atât banda de 2,4 GHz, cât și pe cea de 5 GHz dacă sunt disponibile. Nu dezactivați criptarea routerului pentru test.
+
 Adaptorul nu apare
 ------------------
 

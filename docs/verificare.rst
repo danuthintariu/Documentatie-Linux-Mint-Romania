@@ -1,76 +1,118 @@
 Verificarea imaginii ISO
 ========================
 
-Verificarea imaginii ISO vă permite să depistați o descărcare deteriorată și să confirmați că imaginea corespunde celei publicate de Linux Mint. Efectuați verificarea înainte de a crea stickul USB.
+Înainte să creați stickul USB, verificați dacă fișierul ISO este complet și dacă provine de la Linux Mint. O descărcare întreruptă sau o imagine modificată poate duce la erori de instalare ori poate pune în pericol calculatorul.
 
-Pregătirea fișierelor
----------------------
+Sunt necesare două verificări diferite:
 
-În același director păstrați imaginea ISO și fișierele ``sha256sum.txt`` și ``sha256sum.txt.gpg`` ale aceleiași versiuni. Ghidul :doc:`descarcare` explică unde le găsiți. Nu editați aceste fișiere.
+* **Integritatea:** SHA256 calculează o valoare de 64 de caractere din conținutul fișierului. Dacă fișierul se schimbă, se schimbă și valoarea.
+* **Autenticitatea:** o semnătură digitală confirmă că lista valorilor SHA256 a fost semnată cu cheia Linux Mint. Altfel, o listă modificată ar putea conține chiar valoarea unei imagini nesigure.
 
-Integritatea se verifică prin compararea unei sume SHA256. Autenticitatea se verifică prin semnătura digitală a listei de sume. O sumă corectă dintr-o listă falsificată nu este suficientă.
+Pregătiți fișierele
+-------------------
 
-Metoda simplă pe Linux Mint
----------------------------
+Creați un director numit LinuxMint în Descărcări și salvați în el cele trei fișiere descrise în :doc:`descarcare`: imaginea ``.iso``, ``sha256sum.txt`` și ``sha256sum.txt.gpg``. Luați ultimele două din directorul aceleiași versiuni de pe `serverul de descărcare <https://mirrors.kernel.org/linuxmint/stable/>`_. Salvați fișierele ca atare, fără să le modificați sau să copiați textul într-un fișier nou.
 
-În managerul de fișiere faceți clic dreapta pe imaginea ISO și selectați **Verifică** (Verify), dacă opțiunea este disponibilă. Urmați indicațiile aplicației. Puteți porni același instrument din terminal, deschis în directorul descărcării::
+Metoda simplă, dacă aveți deja Linux Mint
+-----------------------------------------
 
-   mint-iso-verify linuxmint.iso
+Faceți clic dreapta pe fișierul ISO în managerul de fișiere și alegeți **Verifică** (Verify), dacă opțiunea este disponibilă. Instrumentul integrat verifică integritatea și autenticitatea imaginii. Se poate porni și dintr-un terminal deschis în directorul imaginii::
 
-Înlocuiți ``linuxmint.iso`` cu numele exact al imaginii. Așteptați rezultatul ambelor verificări.
+   mint-iso-verify linuxmint-22.3-cinnamon-64bit.iso
+
+Numele imaginii este doar un exemplu. Înlocuiți-l cu numele complet al fișierului descărcat. Dacă aveți spații în nume, puneți-l între ghilimele. Așteptați confirmarea ambelor verificări.
 
 .. figure:: images/verify.png
-   :alt: Instrumentul Linux Mint de verificare a imaginilor ISO
+   :alt: Instrumentul de verificare a imaginii ISO
    :align: center
 
-   Instrumentul Linux Mint de verificare a imaginilor ISO.
+   Exemplu de verificare în Linux Mint.
 
-Verificarea manuală pe Linux sau Windows
-----------------------------------------
+Dacă utilizați Windows, macOS sau altă distribuție Linux, urmați metoda manuală de mai jos.
 
-Pe Linux, deschideți directorul care conține fișierele în managerul de fișiere, apoi alegeți deschiderea unui terminal în acel director. Pe Windows instalați `Gpg4win <https://www.gpg4win.org/>`_ pentru verificarea semnăturii. Deschideți apoi PowerShell în directorul descărcărilor. Dacă nu recunoaște comanda ``gpg``, închideți și redeschideți terminalul după instalare.
+1. Deschideți terminalul în directorul corect
+---------------------------------------------
 
-Pasul 1: identificați cheia de semnare
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* **Linux:** în managerul de fișiere deschideți directorul cu cele trei fișiere. Faceți clic dreapta într-o zonă liberă și alegeți Open in Terminal (Deschide în terminal), dacă este disponibil.
+* **Windows:** instalați `Gpg4win <https://www.gpg4win.org/>`_ de la producător. În File Explorer deschideți directorul, tastați ``powershell`` în bara de adrese și apăsați Enter. Dacă ați instalat Gpg4win cu un terminal deja deschis, închideți-l și deschideți-l din nou.
+* **macOS:** instalați GnuPG de la o sursă indicată pe `pagina proiectului GnuPG <https://gnupg.org/download/>`_ (de exemplu GPG Suite). Deschideți Terminal. Tastați ``cd`` urmat de un spațiu, trageți directorul din Finder în Terminal și apăsați Enter.
 
-În terminalul Linux sau PowerShell executați::
+Comanda ``gpg --version`` trebuie să afișeze versiunea GnuPG. Dacă programul nu este disponibil, instalați-l înainte de a continua. Pe Linux Mint și distribuțiile bazate pe Debian îl puteți instala cu ``sudo apt install gnupg`` dacă lipsește.
 
-   gpg --keyserver hkps://keyserver.ubuntu.com:443 --recv-keys 27DEB15644C6B3CF3BD7D291300F846BA25BAE09
-   gpg --fingerprint 27DEB15644C6B3CF3BD7D291300F846BA25BAE09
+2. Confirmați identitatea cheii de semnare
+------------------------------------------
 
-Amprenta completă a cheii Linux Mint pentru imaginile standard, conform sursei verificate la redactare, este::
+GPG (GnuPG) este un program care poate verifica semnături digitale. Nu trebuie să creați o cheie proprie. Veți importa cheia publică pe care echipa Linux Mint o folosește pentru verificarea imaginilor standard.
+
+O cheie are o amprentă digitală unică (fingerprint). Amprenta publicată în `ghidul oficial Linux Mint <https://linuxmint-installation-guide.readthedocs.io/en/latest/verify.html#authenticity-check>`_ este::
 
    27DE B156 44C6 B3CF 3BD7 D291 300F 846B A25B AE09
 
-Dacă amprenta nu coincide sau cheia nu poate fi importată, opriți verificarea. Pentru imagini vechi, LMDE sau o eventuală schimbare a cheii, confirmați cheia aplicabilă imaginii respective; nu acceptați o cheie necunoscută doar după nume.
+Verificați amprenta și în sursa oficială înainte de a avea încredere în cheie. Pentru LMDE, imagini vechi sau dacă echipa schimbă cheia, confirmați cheia aplicabilă versiunii descărcate.
 
-Pasul 2: verificați semnătura listei
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Importați cheia din serverul de chei publice. Comanda conține amprenta completă, fără spații::
 
-Executați pe oricare dintre cele două sisteme::
+   gpg --keyserver hkp://keys.openpgp.org:80 --recv-key 27DEB15644C6B3CF3BD7D291300F846BA25BAE09
+
+Dacă serverul nu răspunde, puteți încerca alternativa::
+
+   gpg --keyserver hkps://keyserver.ubuntu.com:443 --recv-keys 27DEB15644C6B3CF3BD7D291300F846BA25BAE09
+
+Afișați amprenta cheii importate::
+
+   gpg --fingerprint 27DEB15644C6B3CF3BD7D291300F846BA25BAE09
+
+În rezultat trebuie să regăsiți exact amprenta de mai sus. De exemplu, GPG poate afișa o linie cu amprenta grupată, urmată de numele Linux Mint ISO Signing Key. Spațiile dintre grupuri sunt doar pentru lizibilitate. Nu este suficient ca numele cheii să conțină Linux Mint. Dacă amprenta diferă sau cheia nu se poate importa, nu continuați.
+
+3. Verificați semnătura listei SHA256
+-------------------------------------
+
+Pe toate cele trei sisteme, executați::
 
    gpg --verify sha256sum.txt.gpg sha256sum.txt
 
-Verificați dacă GPG raportează o semnătură validă (Good signature) și dacă identifică cheia verificată anterior. Un avertisment că nu ați certificat personal cheia nu este același lucru cu o semnătură invalidă. Nu ignorați erorile de semnătură, cheia necunoscută sau revocată.
+Primul fișier este semnătura, al doilea este lista semnată. În rezultat căutați mesajul ``Good signature`` (semnătură validă), sau traducerea lui, și verificați că semnătura aparține cheii Linux Mint identificate anterior. GPG poate afișa și un avertisment privind nivelul de încredere acordat cheii în calculatorul dumneavoastră. Acesta nu înseamnă automat o semnătură greșită: identitatea trebuie confirmată prin amprenta oficială.
 
-Pasul 3: comparați suma imaginii
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exemplu orientativ de rezultat reușit (data, versiunea GPG și limba mesajelor pot varia)::
 
-Pe Linux executați::
+   gpg: Good signature from "Linux Mint ISO Signing Key <root@linuxmint.com>"
+
+Mesajul de mai sus, luat singur, nu dovedește identitatea semnatarului. Verificați și cheia indicată de GPG, comparând amprenta completă cu cea oficială. Dacă apare o subcheie de semnare, verificați că aparține cheii publice confirmate; dacă nu puteți stabili această legătură, cereți ajutor.
+
+.. warning::
+
+   Dacă apare ``BAD signature``, o eroare de cheie lipsă, expirată sau revocată ori nu puteți confirma cheia semnatară, nu folosiți imaginea până la clarificare. Nu marcați chei necunoscute drept de încredere pentru a elimina un avertisment.
+
+4. Calculați SHA256 pentru imaginea descărcată
+----------------------------------------------
+
+Pe Linux::
+
+   sha256sum -b linuxmint-22.3-cinnamon-64bit.iso
+
+Pe Windows, în PowerShell::
+
+   Get-FileHash -Algorithm SHA256 -Path .\linuxmint-22.3-cinnamon-64bit.iso
+
+Pe macOS::
+
+   shasum -a 256 linuxmint-22.3-cinnamon-64bit.iso
+
+Înlocuiți numele exemplului cu numele fișierului propriu. Calculul poate dura, fiind vorba de un fișier de câțiva GB. Deschideți lista ``sha256sum.txt`` într-un editor text și găsiți rândul cu exact același nume de fișier. Comparați toate cele 64 de caractere ale valorii calculate cu cele din listă; literele mari și mici sunt echivalente aici. Valorile trebuie să coincidă integral.
+
+Pe Linux puteți folosi și verificarea automată a listei::
 
    sha256sum --ignore-missing -c sha256sum.txt
 
-Rezultatul pentru fișierul ISO pe care îl folosiți trebuie să fie OK. Dacă acesta nu apare în rezultat, verificați numele și versiunea fișierelor. Nu interpretați lipsa lui ca succes.
+În acest caz, rezultatul trebuie să conțină explicit numele ISO și ``OK``. Absența fișierului din rezultat nu reprezintă o verificare reușită. De exemplu, pentru imaginea folosită în comenzile de mai sus, rezultatul așteptat este::
 
-Pe Windows executați în PowerShell::
+   linuxmint-22.3-cinnamon-64bit.iso: OK
 
-   Get-FileHash -Algorithm SHA256 -Path .\linuxmint.iso
+5. Interpretați rezultatul
+--------------------------
 
-Înlocuiți numele exemplului cu numele exact al fișierului. Deschideți ``sha256sum.txt`` cu Notepad și căutați linia cu același nume de ISO. Comparați toate cele 64 de caractere ale sumei; literele mari și mici nu schimbă valoarea hexazecimală.
+* **Semnătură validă și SHA256 identic:** puteți continua.
+* **Semnătură validă, dar SHA256 diferit:** verificați dacă ați ales rândul corect. Dacă da, descărcați din nou ISO.
+* **Semnătură invalidă sau identitate neconfirmată:** opriți-vă, chiar dacă SHA256 coincide. Verificați sursa și descărcați din nou fișierele originale.
 
-Pe macOS puteți calcula suma cu ``shasum -a 256 linuxmint.iso`` și verifica semnătura cu GPG instalat separat.
-
-Rezultatul verificării
-----------------------
-
-Dacă semnătura sau suma nu este validă, nu utilizați imaginea. Verificați dacă ați descărcat fișierele din aceeași versiune, apoi descărcați din nou dacă este necesar. Dacă ambele verificări reușesc, continuați cu :doc:`usb`.
+După ce ambele verificări au reușit, continuați cu :doc:`usb`.

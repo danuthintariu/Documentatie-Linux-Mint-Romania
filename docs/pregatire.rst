@@ -10,6 +10,13 @@ Pentru un sistem Linux Mint modern, urmăriți ca procesorul să accepte arhitec
 
 În Windows deschideți Setări → Sistem → Despre pentru procesor și RAM. În Linux folosiți ``lscpu`` și ``free -h``. Verificați capacitatea unității interne în Gestionare discuri (Windows) sau cu ``lsblk`` (Linux).
 
+Cerințe de bază
+---------------
+
+Pentru edițiile standard, echipa Linux Mint indică 2 GB RAM (4 GB recomandați), 20 GB spațiu pe disc (100 GB recomandați) și rezoluție 1024 × 768. Acestea sunt cerințe orientative ale distribuției; un browser cu multe pagini deschise poate avea nevoie de mai multă memorie. Verificați cerințele versiunii alese pe pagina de descărcare.
+
+În Windows, la **Setări → Sistem → Despre**, verificați câmpul Tip sistem (System type): expresia „procesor x64” indică un procesor compatibil cu imaginile standard. Un stick USB de 8 GB sau mai mare, un port USB funcțional și, de preferat, o conexiune la internet sunt utile pentru instalare.
+
 Salvați datele și accesul la ele
 --------------------------------
 
@@ -25,6 +32,11 @@ Notați capacitatea și modelul discului destinat instalării. Deconectați unit
    lsblk -o NAME,SIZE,MODEL,TYPE,FSTYPE,MOUNTPOINTS
 
 Comanda afișează informații, fără să modifice date. Discul poate avea numele ``sda`` sau ``nvme0n1``, iar partițiile apar sub el. Nu deduceți destinația doar din acest nume, deoarece ordinea dispozitivelor se poate schimba.
+
+UEFI, BIOS și modul de pornire
+------------------------------
+
+UEFI și BIOS sunt programele interne care pornesc calculatorul înainte de sistemul de operare. Nu sunt același lucru cu Linux Mint. Pe calculatoarele moderne se folosește de obicei UEFI. Dacă păstrați Windows, verificați modul său de pornire prin ``msinfo32`` și porniți stickul în același mod. Nu schimbați setările Secure Boot, RAID/RST sau AHCI fără un motiv verificat; pot afecta pornirea Windows sau accesul la date criptate. Detalii în :doc:`dual-boot`.
 
 Înainte de a începe
 -------------------
