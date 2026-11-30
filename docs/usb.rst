@@ -17,6 +17,10 @@ Dacă folosiți Linux Mint
 3. Selectați imaginea ISO în primul câmp și stickul în al doilea. Verificați încă o dată capacitatea dispozitivului.
 4. Apăsați **Scrie** (Write), introduceți parola dacă este solicitată și așteptați mesajul de finalizare.
 
+.. note::
+
+   Capturile din acest articol sunt ilustrative, preluate din ghidul oficial. Aspectul și denumirile pot varia în funcție de versiune și limbă.
+
 .. figure:: images/mintstick.png
    :alt: Imaginea ISO și dispozitivul USB selectate în USB Image Writer
    :align: center

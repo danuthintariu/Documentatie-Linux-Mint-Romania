@@ -12,6 +12,10 @@ Timeshift creează instantanee, adică păstrează starea fișierelor de sistem 
 
 Deschideți meniul Linux Mint, căutați **Timeshift** și introduceți parola de administrator. La prima pornire apare asistentul de configurare. Alegeți RSYNC (copierea fișierelor de sistem) pentru o instalare obișnuită pe ext4. Modul BTRFS este destinat unei instalări cu sistemul de fișiere Btrfs și o structură compatibilă de subvolume; nu convertiți discul doar pentru a-l activa.
 
+.. note::
+
+   Capturile din acest articol sunt ilustrative, preluate din ghidul oficial. Aspectul și denumirile pot varia în funcție de versiune și limbă.
+
 .. figure:: images/timeshift-1.png
    :alt: Selectarea tipului de instantaneu
    :align: center

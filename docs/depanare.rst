@@ -18,6 +18,10 @@ Deschideți meniul temporar de pornire al calculatorului și căutați intrarea 
 Eroare Secure Boot Violation
 ----------------------------
 
+.. note::
+
+   Capturile din acest articol sunt ilustrative, preluate din ghidul oficial. Aspectul și denumirile pot varia în funcție de versiune și limbă.
+
 .. figure:: images/secureboot-violation.jpg
    :alt: Exemplu de mesaj Secure Boot Violation
    :align: center

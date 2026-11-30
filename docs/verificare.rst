@@ -11,7 +11,7 @@ Sunt necesare două verificări diferite:
 Pregătiți fișierele
 -------------------
 
-Creați un director numit LinuxMint în Descărcări și salvați în el cele trei fișiere descrise în :doc:`ghidul de descărcare <descarcare>`: imaginea ``.iso``, ``sha256sum.txt`` și ``sha256sum.txt.gpg``. Descărcați ultimele două fișiere din directorul aceleiași versiuni de pe `serverul de descărcare <https://mirrors.kernel.org/linuxmint/stable/>`_. Salvați fișierele ca atare, fără să le modificați sau să copiați textul într-un fișier nou.
+Creați un director numit LinuxMint în Descărcări și salvați în el cele trei fișiere descrise în :doc:`ghidul de descărcare <descarcare>`: imaginea ``.iso``, ``sha256sum.txt`` și ``sha256sum.txt.gpg``. Descărcați ultimele două fișiere din directorul aceleiași versiuni de pe `serverul de descărcare <https://mirrors.kernel.org/linuxmint/stable/>`_. Pentru LMDE, folosiți directorul versiunii LMDE de pe serverul indicat în :doc:`lmde`, nu directorul ``stable``. Salvați fișierele ca atare, fără să le modificați sau să copiați textul într-un fișier nou.
 
 Metoda simplă, dacă aveți deja Linux Mint
 -----------------------------------------
@@ -21,6 +21,10 @@ Faceți clic dreapta pe fișierul ISO în managerul de fișiere și alegeți **V
    mint-iso-verify linuxmint-22.3-cinnamon-64bit.iso
 
 Numele imaginii este doar un exemplu. Înlocuiți-l cu numele complet al fișierului descărcat. Dacă aveți spații în nume, puneți-l între ghilimele. Așteptați confirmarea ambelor verificări.
+
+.. note::
+
+   Capturile din acest articol sunt ilustrative, preluate din ghidul oficial. Aspectul și denumirile pot varia în funcție de versiune și limbă.
 
 .. figure:: images/verify.png
    :alt: Instrumentul de verificare a imaginii ISO

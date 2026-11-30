@@ -18,3 +18,7 @@ https://forums.linux-mint.ro
 
 - [Linux Mint România](https://linux-mint.ro)
 - [Forumul Linux Mint România](https://forums.linux-mint.ro)
+
+## Licență
+
+Textele originale ale documentației: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Capturile oficiale preluate rămân CC0; identitatea vizuală și materialele terțe își păstrează drepturile proprii. Detalii: [Despre proiect și surse](https://docs.linux-mint.ro/despre.html).

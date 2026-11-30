@@ -10,6 +10,10 @@ Pentru Wi-Fi apăsați pictograma rețelei din panou, selectați rețeaua propri
 
 Deschideți setările de limbă căutând Limbi (Languages) în meniu. Dacă instrumentul semnalează traduceri lipsă, instalați pachetele respective și selectați româna drept limbă preferată. Este posibil să fie necesară închiderea sesiunii și autentificarea din nou. Verificați separat dispunerea tastelor și fusul orar.
 
+.. note::
+
+   Capturile din acest articol sunt ilustrative, preluate din ghidul oficial. Aspectul și denumirile pot varia în funcție de versiune și limbă.
+
 .. figure:: images/mintlocale.png
    :alt: Instrumentul de configurare a limbii
    :align: center
@@ -27,12 +31,12 @@ Deschideți setările de limbă căutând Limbi (Languages) în meniu. Dacă ins
 Configurați restaurarea sistemului și instalați actualizările
 -------------------------------------------------------------
 
-Deschideți Timeshift și creați primul instantaneu (copie a stării sistemului) conform :doc:`ghidului Timeshift <timeshift>`. Apoi deschideți Managerul de actualizări și aplicați actualizările disponibile conform :doc:`ghidului de actualizare a sistemului <actualizari>`. Reporniți dacă este necesar. Configurați separat copiile de rezervă ale datelor personale conform :doc:`ghidului pentru copii de rezervă <backup>`.
+Deschideți Timeshift și creați primul instantaneu (copie a stării sistemului) conform :doc:`ghidului Timeshift <timeshift>`. Apoi deschideți Administratorul de actualizări și aplicați actualizările disponibile conform :doc:`ghidului de actualizare a sistemului <actualizari>`. Reporniți dacă este necesar. Configurați separat copiile de rezervă ale datelor personale conform :doc:`ghidului pentru copii de rezervă <backup>`.
 
 Verificați componentele hardware
 --------------------------------
 
-Deschideți Managerul de drivere, conform :doc:`ghidului pentru drivere <drivere>`, și instalați un driver suplimentar numai dacă este necesar. Testați sunetul, afișajul, intrarea în repaus și revenirea din repaus, tastatura și dispozitivele USB. Conectați imprimanta și imprimați o pagină de test conform :doc:`ghidului pentru imprimante și scanere <imprimante>`.
+Deschideți Administratorul de drivere, conform :doc:`ghidului pentru drivere <drivere>`, și instalați un driver suplimentar numai dacă este necesar. Testați sunetul, afișajul, intrarea în repaus și revenirea din repaus, tastatura și dispozitivele USB. Conectați imprimanta și imprimați o pagină de test conform :doc:`ghidului pentru imprimante și scanere <imprimante>`.
 
 Instalați codecurile multimedia
 -------------------------------

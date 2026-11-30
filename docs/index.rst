@@ -7,7 +7,7 @@ Dacă nu ați mai folosit Linux Mint, parcurgeți secțiunea **Primii pași** î
 
 .. note::
 
-   Documentația este redactată de comunitatea Linux Mint România, independentă de echipa oficială Linux Mint. Conține ghiduri comunitare originale, nu traduceri ale ghidurilor oficiale. Sursele tehnice sunt centralizate în pagina :doc:`Despre proiect și surse <despre>`.
+   Documentația este redactată de comunitatea Linux Mint România, independentă de echipa oficială Linux Mint. Conține ghiduri comunitare originale, nu traduceri ale ghidurilor oficiale. Versiunile vizate, stadiul verificării practice și sursele tehnice sunt prezentate în pagina :doc:`Despre proiect și surse <despre>`. Dacă un termen nu vă este familiar, consultați :doc:`glosarul <glosar>`.
 
 .. toctree::
    :maxdepth: 1
@@ -20,6 +20,7 @@ Dacă nu ați mai folosit Linux Mint, parcurgeți secțiunea **Primii pași** î
    usb
    instalare
    dual-boot
+   lmde
 
 .. toctree::
    :maxdepth: 1
@@ -43,6 +44,7 @@ Dacă nu ați mai folosit Linux Mint, parcurgeți secțiunea **Primii pași** î
    wifi
    sunet
    depanare
+   glosar
 
 .. toctree::
    :maxdepth: 1

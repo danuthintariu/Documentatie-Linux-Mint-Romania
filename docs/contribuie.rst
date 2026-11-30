@@ -17,3 +17,7 @@ Reguli de redactare
 -------------------
 
 Folosiți diacritice și instrucțiuni complete, explicate în ordine. O captură trebuie să ilustreze pasul explicat, nu să înlocuiască textul. Salvați capturile explicative în directorul ``docs/images``, folosiți legende și descrieri alternative. Nu includeți date personale sau capturi pentru care nu aveți drept de reutilizare. Nu copiați texte din alte ghiduri fără permisiune. Sursele tehnice și licențele se centralizează în pagina :doc:`Despre proiect și surse <despre>`.
+
+Pentru instrucțiunile testate practic, precizați ediția, versiunea, data verificării și rezultatul. Dacă nu ați efectuat testul, menționați sursa tehnică și nu prezentați instrucțiunile ca fiind testate. Pentru capturile noi, precizați versiunea sistemului, mediul desktop și limba interfeței.
+
+Prin trimiterea unei contribuții originale la text, acceptați publicarea acesteia sub licența CC BY-SA 4.0 descrisă în :doc:`despre`. Contribuiți numai cu materiale pentru care aveți drepturile necesare.

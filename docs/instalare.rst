@@ -1,7 +1,7 @@
 Instalarea Linux Mint
 =====================
 
-Acest ghid vă conduce de la pornirea calculatorului de pe stickul USB până la prima autentificare în sistemul instalat. Este destinat edițiilor Linux Mint bazate pe Ubuntu. Dacă doriți să păstrați Windows, pregătiți mai întâi calculatorul conform :doc:`ghidului de instalare alături de Windows <dual-boot>`.
+Acest ghid vă conduce de la pornirea calculatorului de pe stickul USB până la prima autentificare în sistemul instalat. Este destinat edițiilor Linux Mint bazate pe Ubuntu. Pentru ediția bazată pe Debian, consultați :doc:`ghidul LMDE <lmde>`. Dacă doriți să păstrați Windows, pregătiți mai întâi calculatorul conform :doc:`ghidului de instalare alături de Windows <dual-boot>`.
 
 Veți avea nevoie de stickul pregătit conform :doc:`ghidului de creare a stickului USB <usb>`, de o copie de rezervă verificată și de acces la calculator pe durata instalării. Consultați articolul „:doc:`pregatire`” înainte de orice modificare a discului.
 
@@ -20,7 +20,7 @@ Introduceți stickul și deschideți meniul de pornire al calculatorului, apoi a
 
 Testați tastatura, touchpadul (suprafața tactilă a laptopului), conexiunea la internet, sunetul și afișajul. Deschideți un browser pentru a verifica accesul la internet. Dacă apar probleme importante, rezolvați-le înainte de instalare. Modificările făcute în această sesiune nu sunt păstrate în mod normal după repornire. Nu salvați aici singura copie a unui document.
 
-Sesiunea live este mai lentă decât sistemul instalat și unele instrumente, de exemplu Timeshift sau Managerul de actualizări, nu funcționează la fel. Nu interpretați acest lucru ca o defecțiune. Contul temporar este ``mint``; dacă sesiunea live solicită o parolă pentru acest cont, încercați Enter fără a introduce o parolă. Acest lucru nu se aplică sistemului instalat.
+Sesiunea live este mai lentă decât sistemul instalat și unele instrumente, de exemplu Timeshift sau Administratorul de actualizări, nu funcționează la fel. Nu interpretați acest lucru ca o defecțiune. Contul temporar este ``mint``; dacă sesiunea live solicită o parolă pentru acest cont, încercați Enter fără a introduce o parolă. Acest lucru nu se aplică sistemului instalat.
 
 Când sunteți gata să începeți, faceți dublu clic pe pictograma **Instalare Linux Mint** (Install Linux Mint) de pe desktop.
 

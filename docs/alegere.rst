@@ -1,12 +1,16 @@
 Alegerea ediției Linux Mint
 ===========================
 
-Linux Mint este o distribuție Linux: un sistem de operare complet, care include aplicații și instrumente pentru utilizarea zilnică. Este disponibil în mai multe ediții. Diferența principală dintre Cinnamon, MATE și Xfce este mediul desktop, adică interfața pe care o vedeți după pornire: meniul, panoul cu aplicații și ferestrele. Toate trei folosesc aceeași bază de sistem și permit instalarea majorității acelorași aplicații.
+Linux Mint este o :term:`distribuție Linux <Distribuție Linux>`: un sistem de operare complet, care include aplicații și instrumente pentru utilizarea zilnică. Este disponibil în mai multe ediții. Diferența principală dintre Cinnamon, MATE și Xfce este mediul desktop, adică interfața pe care o vedeți după pornire: meniul, panoul cu aplicații și ferestrele. Toate trei folosesc aceeași bază de sistem și permit instalarea majorității acelorași aplicații.
 
 Cinnamon – recomandată pentru majoritatea utilizatorilor
 --------------------------------------------------------
 
 Cinnamon oferă un meniu de aplicații, o bară de activități, o zonă de notificări și un manager de fișiere numit Nemo. Organizarea este familiară persoanelor care vin de pe Windows. Este ediția pe care o recomandăm pentru început, pe un calculator modern.
+
+.. note::
+
+   Capturile din acest articol sunt ilustrative, preluate din ghidul oficial. Aspectul și denumirile pot varia în funcție de versiune și limbă.
 
 .. figure:: images/cinnamon.png
    :alt: Desktop Cinnamon
@@ -39,7 +43,7 @@ Xfce folosește managerul de fișiere Thunar și oferă un desktop configurabil,
 Ce este LMDE?
 -------------
 
-Linux Mint Debian Edition (LMDE) este o variantă bazată pe Debian, nu un al patrulea mediu desktop. Folosește Cinnamon, însă pachetele și procedurile de actualizare diferă. Ghidurile noastre de instalare și trecere la o versiune nouă vizează în principal edițiile Linux Mint bazate pe Ubuntu.
+Linux Mint Debian Edition (LMDE) este o variantă bazată pe Debian, nu un al patrulea mediu desktop. Folosește Cinnamon, însă pachetele și procedurile de actualizare diferă. Pentru diferențe, instalare și actualizare, consultați :doc:`ghidul LMDE <lmde>`.
 
 Cum alegeți ediția potrivită
 ----------------------------

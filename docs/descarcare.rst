@@ -10,6 +10,8 @@ Accesați `pagina de descărcare Linux Mint <https://linux-mint.ro/download/>`_.
 
 În lista de servere de descărcare (mirrors), alegeți un server apropiat. Descărcarea directă prin HTTPS este cea mai simplă pentru începători. Dacă utilizați un client BitTorrent, folosiți fișierul torrent oferit de pagina oficială.
 
+Pentru Linux Mint Debian Edition, folosiți pagina oficială de descărcare indicată în :doc:`lmde`. Directorul ``stable`` de pe serverele de descărcare este destinat edițiilor standard, nu imaginilor LMDE.
+
 Un exemplu de nume de fișier
 ----------------------------
 
