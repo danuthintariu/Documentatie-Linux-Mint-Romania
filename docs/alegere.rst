@@ -9,10 +9,10 @@ Cinnamon – alegerea obișnuită
 Cinnamon oferă un meniu de aplicații, o bară de activități, o zonă de notificări și un manager de fișiere numit Nemo. Organizarea este familiară persoanelor care vin de pe Windows. Este recomandarea noastră de pornire pentru un calculator modern.
 
 .. figure:: images/cinnamon.png
-   :alt: Desktopul Cinnamon, cu meniul aplicațiilor deschis
+   :alt: Desktop Cinnamon
    :align: center
 
-   Desktopul Cinnamon, cu meniul aplicațiilor deschis.
+   Desktop Cinnamon.
 
 MATE – interfață tradițională
 -----------------------------
@@ -20,10 +20,10 @@ MATE – interfață tradițională
 MATE pune accent pe organizarea clasică a panourilor și ferestrelor. Managerul de fișiere se numește Caja. Este potrivit dacă preferați un desktop tradițional și simplu de configurat.
 
 .. figure:: images/mate.png
-   :alt: Desktopul MATE
+   :alt: Desktop MATE
    :align: center
 
-   Desktopul MATE.
+   Desktop MATE.
 
 Xfce – interfață cu consum redus de resurse
 -------------------------------------------
@@ -31,10 +31,10 @@ Xfce – interfață cu consum redus de resurse
 Xfce folosește managerul de fișiere Thunar și oferă un desktop configurabil, potrivit și pentru calculatoare mai vechi. Dacă Cinnamon răspunde greu pe calculatorul dumneavoastră, încercați Xfce înainte de a schimba hardware-ul.
 
 .. figure:: images/xfce.png
-   :alt: Desktopul Xfce
+   :alt: Desktop Xfce
    :align: center
 
-   Desktopul Xfce.
+   Desktop Xfce.
 
 Ce este LMDE?
 -------------
