@@ -1,10 +1,17 @@
+/* Sidebar logo */
 .sidebar-logo {
+    display: block;
     width: 100%;
-    max-width: 220px;
+    max-width: 240px;
     height: auto;
     margin: 0 auto;
+    padding: 12px;
+    background: #31543e;
+    border-radius: 8px;
+    box-sizing: border-box;
 }
 
+/* Sidebar title */
 .sidebar-brand-text {
     text-align: center;
     font-size: 1.4rem;
