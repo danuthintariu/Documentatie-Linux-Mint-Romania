@@ -6,14 +6,14 @@ Nu reinstalați Linux Mint la prima problemă. În multe cazuri, informațiile d
 Dacă sistemul nu pornește
 -------------------------
 
-Scoateți stickul de instalare și dispozitivele externe inutile. Verificați meniul de pornire UEFI și alegeți discul instalat sau intrarea Linux Mint (uneori numită ubuntu). Dacă apare GRUB, încercați Advanced options for Linux Mint și selectați un nucleu anterior, dacă este disponibil, mai ales dacă problema a apărut după o actualizare. Nu ștergeți intrările de pornire și nu formatați partițiile.
+Scoateți stickul de instalare și dispozitivele externe inutile. Verificați meniul de pornire UEFI și selectați discul pe care este instalat Linux Mint sau intrarea de pornire a sistemului (uneori numită ubuntu). Dacă apare meniul GRUB (programul de pornire a sistemului), încercați Opțiuni avansate pentru Linux Mint (Advanced options for Linux Mint) și selectați un nucleu anterior, dacă este disponibil, mai ales dacă problema a apărut după o actualizare. Nu ștergeți intrările de pornire și nu formatați partițiile.
 
-Dacă sistemul nu pornește deloc, porniți de pe stick conform :doc:`usb`. Verificați dacă datele sunt accesibile și salvați-le separat înaintea operațiunilor de reparare. Dacă aveți un instantaneu, consultați :doc:`timeshift`. Nu confirmați repararea partițiilor sau instalarea unui sistem nou dacă nu sunteți sigur care este discul corect.
+Dacă sistemul nu pornește deloc, porniți de pe stick conform :doc:`ghidului de creare a stickului USB <usb>`. Verificați dacă datele sunt accesibile și salvați-le separat înainte de a încerca repararea sistemului. Dacă aveți un instantaneu, consultați articolul „:doc:`timeshift`”. Nu confirmați repararea partițiilor sau instalarea unui sistem nou dacă nu puteți identifica discul corect.
 
-UEFI pornește direct Windows
-----------------------------
+Calculatorul pornește direct în Windows (UEFI)
+----------------------------------------------
 
-Porniți din meniul temporar al calculatorului și căutați intrarea ``ubuntu`` sau Linux Mint. Pe un sistem UEFI, comanda ``sudo efibootmgr`` executată în sesiunea live pornită în UEFI afișează intrările și ordinea de pornire (BootOrder). Este o verificare, nu modifică ordinea. Dacă intrarea corectă funcționează, puteți schimba ordinea din setările UEFI ale calculatorului, punând Linux Mint înainte de Windows Boot Manager. Nu ștergeți intrări. Dacă intrarea lipsește, publicați rezultatul comenzii pe forum înainte de a încerca reinstalarea încărcătorului de pornire.
+Deschideți meniul temporar de pornire al calculatorului și căutați intrarea ``ubuntu`` sau Linux Mint. Pe un sistem UEFI, comanda ``sudo efibootmgr`` executată în sesiunea live pornită în UEFI afișează intrările și ordinea de pornire (BootOrder). Comanda doar afișează informații, fără să modifice ordinea de pornire. Dacă intrarea corectă funcționează, puteți schimba ordinea din setările UEFI ale calculatorului, mutând intrarea Linux Mint înaintea intrării Windows Boot Manager. Nu ștergeți intrări. Dacă intrarea lipsește, publicați rezultatul comenzii pe forum înainte de a încerca reinstalarea încărcătorului de pornire.
 
 Eroare Secure Boot Violation
 ----------------------------
@@ -24,14 +24,14 @@ Eroare Secure Boot Violation
 
    Mesajul poate diferi în funcție de producător.
 
-Secure Boot verifică semnăturile componentelor de pornire. Dacă sistemul nu pornește, notați eroarea și verificați dacă apare înainte sau după instalare. Verificați mai întâi ISO și încercați un mediu de instalare actual, verificat. Un driver suplimentar poate necesita înregistrarea unei chei MOK. Dacă luați în calcul dezactivarea Secure Boot în UEFI, verificați efectele asupra Windows și salvați cheia de recuperare BitLocker înainte de modificare. Nu dezactivați protecția ca pas implicit și nu reinstalați fără copii de rezervă.
+Secure Boot verifică semnăturile componentelor de pornire. Dacă sistemul nu pornește, notați eroarea și verificați dacă apare înainte sau după instalare. Verificați mai întâi imaginea ISO și încercați un mediu de instalare actual, verificat. Un driver suplimentar poate necesita înregistrarea unei chei MOK (Machine Owner Key), folosită pentru autorizarea anumitor module suplimentare. Dacă luați în calcul dezactivarea Secure Boot în UEFI, verificați efectele asupra Windows și salvați cheia de recuperare BitLocker înainte de modificare. Nu dezactivați protecția ca pas implicit și nu reinstalați fără copii de rezervă.
 
-Dacă meniul GRUB este ascuns, pe multe calculatoare poate fi afișat ținând apăsată tasta Shift în modul BIOS sau apăsând repetat Esc imediat după ecranul firmware în UEFI. Din Advanced options puteți alege un nucleu anterior sau Recovery mode, dacă este disponibil. Nu folosiți opțiuni de reparare pe care nu le înțelegeți.
+Dacă meniul GRUB este ascuns, pe multe calculatoare poate fi afișat ținând apăsată tasta Shift în modul BIOS sau apăsând repetat Esc imediat după ecranul inițial afișat de UEFI. Din opțiunile avansate puteți alege un nucleu anterior sau modul de recuperare (Recovery mode), dacă este disponibil. Nu folosiți opțiuni de reparare pe care nu le înțelegeți.
 
-Dacă sistemul pornește, dar o funcție nu lucrează
--------------------------------------------------
+Dacă sistemul pornește, dar o funcție nu funcționează corect
+------------------------------------------------------------
 
-Pentru rețea urmați :doc:`wifi`, pentru sunet :doc:`sunet`, pentru drivere :doc:`drivere` și pentru imprimante :doc:`imprimante`. Testați o singură modificare odată, pentru a putea identifica ce a rezolvat problema.
+Consultați ghidurile de :doc:`depanare a conexiunii Wi-Fi <wifi>` și de :doc:`depanare a sunetului <sunet>`, precum și ghidurile despre :doc:`drivere <drivere>` și :doc:`imprimante și scanere <imprimante>`. Testați o singură modificare odată, pentru a putea identifica ce a rezolvat problema.
 
 Informații utile pentru diagnostic
 ----------------------------------
@@ -43,12 +43,12 @@ Deschideți terminalul și executați::
    df -h
    journalctl -b -p warning --no-pager
 
-Prima comandă oferă un rezumat hardware și software; opțiunea -z filtrează anumite informații sensibile, dar nu înlocuiește verificarea manuală. Ultima comandă afișează avertismentele și erorile de la pornirea curentă, nu toate mesajele sunt probleme care necesită reparație. Nu publicați parole, tokenuri, chei, date personale, adrese publice sau jurnale integrale fără verificare.
+Prima comandă oferă un rezumat al componentelor hardware și al sistemului; opțiunea ``-z`` filtrează anumite informații sensibile, dar nu înlocuiește verificarea manuală. A doua comandă afișează versiunea nucleului, iar a treia spațiul disponibil pe sistemele de fișiere montate. Ultima afișează avertismentele și erorile înregistrate de la ultima pornire; nu toate indică probleme care trebuie remediate. Nu publicați parole, tokenuri, chei, date personale, adrese publice sau jurnale integrale fără verificare.
 
 Cum formulați întrebarea pe forum
 ---------------------------------
 
-Accesați `forumul Linux Mint România <https://forums.linux-mint.ro/>`_. Căutați dacă există deja o soluție și, dacă nu, deschideți un subiect cu titlu clar, de exemplu «Adaptorul Wi-Fi nu apare după actualizare». Includeți:
+Accesați `forumul Linux Mint România <https://forums.linux-mint.ro/>`_. Căutați dacă există deja o soluție și, dacă nu, deschideți un subiect cu titlu clar, de exemplu „Adaptorul Wi-Fi nu apare după actualizare”. Includeți:
 
 * versiunea și ediția Linux Mint;
 * modelul componentei afectate;

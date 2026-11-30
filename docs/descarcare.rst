@@ -6,14 +6,14 @@ Fișierul ISO conține sistemul Linux Mint și instalatorul. Nu este o aplicați
 Alegeți versiunea și ediția
 ---------------------------
 
-Accesați `pagina de descărcare Linux Mint <https://linux-mint.ro/download/>`_. Alegeți o versiune stabilă, aflată în perioada de suport, și ediția aleasă conform :doc:`alegere`. Dacă nu doriți să testați o versiune în dezvoltare, evitați imaginile marcate BETA.
+Accesați `pagina de descărcare Linux Mint <https://linux-mint.ro/download/>`_. Alegeți o versiune stabilă, care beneficiază încă de actualizări de securitate, și ediția stabilită în :doc:`ghidul de alegere a ediției <alegere>`. Dacă nu doriți să testați o versiune în dezvoltare, evitați imaginile marcate BETA.
 
 În lista de servere de descărcare (mirrors), alegeți un server apropiat. Descărcarea directă prin HTTPS este cea mai simplă pentru începători. Dacă utilizați un client BitTorrent, folosiți fișierul torrent oferit de pagina oficială.
 
 Un exemplu de nume de fișier
 ----------------------------
 
-``linuxmint-22.3-cinnamon-64bit.iso`` este un exemplu: 22.3 este versiunea, Cinnamon este ediția, iar 64bit arată arhitectura. Numele pe care îl descărcați poate fi diferit. Rețineți-l pentru verificarea imaginii. Dacă browserul afișează încă progresul sau o extensie temporară, descărcarea nu este completă.
+``linuxmint-22.3-cinnamon-64bit.iso`` este un exemplu: 22.3 este versiunea, Cinnamon este ediția, iar ``64bit`` indică arhitectura pe 64 de biți. Numele fișierului descărcat poate fi diferit. Rețineți-l pentru verificarea imaginii. Dacă browserul afișează încă descărcarea în curs sau fișierul are o extensie temporară, descărcarea nu este completă.
 
 Salvați cele trei fișiere
 -------------------------
@@ -21,13 +21,13 @@ Salvați cele trei fișiere
 Creați un director separat, de exemplu LinuxMint, în directorul Descărcări. Salvați în el:
 
 * imaginea cu extensia ``.iso``;
-* lista de sume de control ``sha256sum.txt``;
+* lista sumelor de control SHA256 ``sha256sum.txt``;
 * semnătura digitală ``sha256sum.txt.gpg``.
 
-Fișierele de verificare se află în directorul aceleiași versiuni de pe serverul de descărcare. Dacă browserul afișează conținutul fișierului text în loc să îl descarce, folosiți clic dreapta → Salvează legătura ca. Nu copiați și lipiți conținutul într-un fișier nou, deoarece semnătura verifică fișierul original.
+Fișierele de verificare se află în directorul aceleiași versiuni de pe serverul de descărcare. Dacă browserul afișează conținutul fișierului text în loc să îl descarce, reveniți la lista de fișiere, faceți clic dreapta pe legătură și alegeți opțiunea de salvare a acesteia (Save Link As). Nu copiați și lipiți conținutul într-un fișier nou, deoarece semnătura verifică fișierul original.
 
-Dacă pagina comunității vă trimite direct la imaginea ISO și nu găsiți celelalte două fișiere, deschideți `serverul de descărcare Kernel.org <https://mirrors.kernel.org/linuxmint/stable/>`_ și intrați în directorul corespunzător versiunii ISO. Descărcați lista și semnătura din acel director. Puteți folosi și lista de servere de la `Linux Mint <https://linuxmint.com/download.php>`_.
+Dacă pagina comunității vă trimite direct la imaginea ISO și nu găsiți celelalte două fișiere, deschideți `serverul de descărcare Kernel.org <https://mirrors.kernel.org/linuxmint/stable/>`_ și deschideți directorul corespunzător versiunii Linux Mint descărcate. Descărcați lista și semnătura din acel director. Puteți folosi și lista de servere de la `Linux Mint <https://linuxmint.com/download.php>`_.
 
-Nu amestecați imaginile și listele de sume din versiuni diferite. Așteptați finalizarea descărcării înainte de verificare.
+Nu amestecați imaginile ISO și listele sumelor de control din versiuni diferite. Așteptați finalizarea descărcării înainte de verificare.
 
-Urmați :doc:`verificare`, apoi :doc:`usb`.
+Urmați articolul „:doc:`verificare`”, apoi articolul „:doc:`usb`”.

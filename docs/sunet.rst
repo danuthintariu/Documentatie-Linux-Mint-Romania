@@ -3,17 +3,17 @@ Depanarea sunetului
 
 Dacă nu se aude nimic sau microfonul nu funcționează, începeți cu setările desktopului. Nu reinstalați sistemul sau driverele înainte de a verifica ieșirea audio.
 
-Verificați redarea
-------------------
+Verificați redarea sunetului
+----------------------------
 
-Apăsați pictograma difuzorului din panou și verificați nivelul volumului. Deschideți setările de sunet și căutați fila Output (Ieșire). Selectați difuzoarele interne, căștile sau ieșirea HDMI dorită. Un monitor conectat prin HDMI poate deveni ieșirea implicită chiar dacă nu are difuzoare.
+Apăsați pictograma difuzorului din panou și verificați nivelul volumului. Deschideți setările de sunet și căutați fila Ieșire (Output). Selectați difuzoarele interne, căștile sau ieșirea HDMI dorită. Un monitor conectat prin HDMI poate deveni ieșirea implicită chiar dacă nu are difuzoare.
 
-Redați un fișier audio local și urmăriți dacă indicatorul de nivel reacționează. Verificați dacă aplicația are propriul volum dezactivat. Testați și cu altă aplicație; dacă doar una nu funcționează, problema poate fi în configurarea acesteia.
+Redați un fișier audio local și urmăriți dacă indicatorul de nivel reacționează. Verificați dacă sunetul este dezactivat în aplicația respectivă sau dacă volumul acesteia este prea mic. Testați și cu altă aplicație; dacă problema apare doar într-o aplicație, problema poate fi în configurarea acesteia.
 
 Microfonul
 ----------
 
-În fila Input (Intrare) selectați microfonul dorit, vorbiți și observați indicatorul de nivel. Verificați comutatorul fizic al microfonului și permisiunile aplicației. Pentru căști Bluetooth, profilul folosit pentru conversații poate avea altă calitate decât profilul de redare muzicală.
+În fila Intrare (Input) selectați microfonul dorit, vorbiți și observați indicatorul de nivel. Verificați comutatorul fizic al microfonului și permisiunile aplicației. Pentru căști Bluetooth, profilul folosit pentru conversații poate oferi o calitate mai redusă a sunetului decât profilul de redare muzicală.
 
 Căști Bluetooth și sunet HDMI
 -----------------------------
@@ -29,9 +29,9 @@ Identificați dispozitivele
    aplay -l
    arecord -l
 
-Aceste comenzi afișează informații despre dispozitivele audio și interfețele de redare sau înregistrare. Pentru serverul audio puteți încerca ``pactl info``, iar pe sisteme PipeWire ``wpctl status`` dacă utilitarul este disponibil. Nu aplicați comenzi de resetare pentru un server audio pe care sistemul nu îl folosește.
+Aceste comenzi afișează informații despre dispozitivele audio și interfețele de redare sau înregistrare. Pentru a identifica sistemul care gestionează sunetul, puteți folosi ``pactl info``, iar pe sisteme PipeWire ``wpctl status`` dacă utilitarul respectiv este disponibil. Nu aplicați comenzi de resetare pentru un server audio pe care sistemul nu îl folosește.
 
 Dacă problema a apărut după actualizare
 ---------------------------------------
 
-Notați versiunea nucleului cu ``uname -r``. Dacă există un nucleu anterior funcțional, testați-l conform :doc:`actualizari`. Dacă dispozitivul a încetat să fie detectat după o modificare importantă, puteți utiliza :doc:`timeshift` pentru revenire. Pentru ajutor includeți rezultatele comenzilor și tipul ieșirii (internă, USB, HDMI sau Bluetooth), conform :doc:`depanare`.
+Notați versiunea nucleului cu ``uname -r``. Dacă există un nucleu anterior funcțional, testați-l conform :doc:`ghidului de actualizare a sistemului <actualizari>`. Dacă dispozitivul a încetat să fie detectat după o modificare importantă, puteți folosi :doc:`Timeshift <timeshift>` pentru a restaura o stare anterioară a sistemului. Pentru ajutor includeți rezultatele comenzilor și tipul ieșirii (internă, USB, HDMI sau Bluetooth), conform :doc:`ghidului de depanare <depanare>`.
