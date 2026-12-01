@@ -66,3 +66,17 @@
     stroke-linecap: round;
     stroke-linejoin: round;
 }
+
+
+/* Glossary alphabetical headings */
+#glosar-de-termeni > section > h2 {
+    font-size: 1.375rem;
+    font-weight: 600;
+    color: var(--color-brand-primary);
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+/* Glossary terms */
+#glosar-de-termeni dl.glossary > dt {
+    font-weight: 600;
+}
