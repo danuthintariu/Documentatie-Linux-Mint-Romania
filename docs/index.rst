@@ -48,6 +48,14 @@ Dacă nu ați mai folosit Linux Mint, parcurgeți secțiunea **Primii pași** î
 
 .. toctree::
    :maxdepth: 1
+   :caption: Contribuții la proiect
+
+   traduceri-stil
+   traduceri-launchpad
+   traduceri-verificare
+
+.. toctree::
+   :maxdepth: 1
    :caption: Comunitate
 
    contribuie
