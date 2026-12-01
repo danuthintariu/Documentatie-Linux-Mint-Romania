@@ -35,6 +35,13 @@ verificarea. Dacă pachetul nu este disponibil în ediția sau versiunea utiliza
 consultați echipa de traducere; nu adăugați depozite incompatibile doar pentru
 instalarea acestuia.
 
+.. figure:: images/traduceri/verificare-traduceri.png
+   :alt: Fereastra Translation Checker, cu textele originale, traducerile și coloana Issue.
+   :align: center
+
+   Exemplu de rezultat în Translation Checker: coloana „Issue” indică problema tehnică detectată. Captură din ghidul oficial Linux Mint, reprodusă în articolul comunității; exemplul folosește traduceri în limba neerlandeză.
+
+
 .. important::
 
    Validarea tehnică nu garantează corectitudinea traducerii. Instrumentul nu
