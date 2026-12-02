@@ -1,82 +1,235 @@
-/* Sidebar logo */
+/*  Furo layout and navigation, with a compact Read the Docs-inspired skin. */
+
+/* 1. Page palette */
+body {
+    --mint-canvas: #e9e9e9;
+    --mint-paper: #fcfcfc;
+    --mint-heading: #303030;
+    --mint-sidebar: #343131;
+    --mint-header: #31543e;
+    --mint-nav-text: #dedede;
+    --mint-nav-caption: #a9c7a1;
+    --mint-nav-hover: #494646;
+    --mint-nav-active: #fcfcfc;
+    --mint-nav-active-text: #292929;
+    --mint-nav-nested: #dedede;
+    --mint-nav-nested-text: #353535;
+    --color-brand-primary: #386b49;
+    --color-brand-content: #386b49;
+    --color-brand-visited: #4c6352;
+    --color-background-primary: var(--mint-paper);
+    --color-background-secondary: #f0f0f0;
+    --color-background-border: #d8d8d8;
+    background: var(--mint-canvas);
+}
+body[data-theme="dark"] {
+    --mint-canvas: #1b1b1b;
+    --mint-paper: #252525;
+    --mint-heading: #ededed;
+    --mint-nav-active: #555151;
+    --mint-nav-active-text: #fff;
+    --mint-nav-nested: #403d3d;
+    --mint-nav-nested-text: #e3e3e3;
+    --color-brand-primary: #a4c99a;
+    --color-brand-content: #a4c99a;
+    --color-brand-visited: #b4c6ad;
+    --color-background-secondary: #303030;
+    --color-background-border: #454545;
+}
+@media (prefers-color-scheme: dark) {
+    body:not([data-theme="light"]):not([data-theme="dark"]) {
+        --mint-canvas: #1b1b1b;
+        --mint-paper: #252525;
+        --mint-heading: #ededed;
+        --mint-nav-active: #555151;
+        --mint-nav-active-text: #fff;
+        --mint-nav-nested: #403d3d;
+        --mint-nav-nested-text: #e3e3e3;
+        --color-brand-primary: #a4c99a;
+        --color-brand-content: #a4c99a;
+        --color-brand-visited: #b4c6ad;
+        --color-background-secondary: #303030;
+        --color-background-border: #454545;
+    }
+}
+
+/* 2. Sidebar — retain Furo's native drawer and scrolling */
+.sidebar-drawer {
+    --color-sidebar-background: var(--mint-sidebar);
+    --color-sidebar-background-border: var(--mint-sidebar);
+    --color-sidebar-brand-text: #fff;
+    --color-sidebar-caption-text: var(--mint-nav-caption);
+    --color-sidebar-link-text: var(--mint-nav-text);
+    --color-sidebar-link-text--top-level: var(--mint-nav-text);
+    --color-sidebar-item-background: transparent;
+    --color-sidebar-item-background--current: var(--mint-nav-active);
+    --color-sidebar-item-background--hover: var(--mint-nav-hover);
+    --color-sidebar-item-expander-background: transparent;
+    --color-sidebar-item-expander-background--hover: #777;
+    --color-foreground-primary: #eee;
+    --color-foreground-secondary: #ccc;
+    --color-foreground-muted: #bbb;
+    background: var(--mint-sidebar);
+    border: 0;
+    color: var(--mint-nav-text);
+}
+.sidebar-container, .sidebar-sticky { background: var(--mint-sidebar); }
+.sidebar-brand {
+    display: block;
+    margin: 0;
+    padding: 16px 14px 10px;
+    background: var(--mint-header);
+    text-align: center;
+    text-decoration: none;
+}
 .sidebar-logo {
     display: block;
     width: 100%;
-    max-width: 240px;
+    max-width: 224px;
     height: auto;
     margin: 0 auto;
-    padding: 12px;
-    background: #31543e;
-    border-radius: 8px;
-    box-sizing: border-box;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
 }
-
-/* Sidebar title */
 .sidebar-brand-text {
+    margin: 8px 0 0;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
     text-align: center;
-    font-size: 1.4rem;
-    font-weight: 500;
 }
 
-/* =========================================================
-   Community navigation
-   ========================================================= */
-
+/* 3. Search and community links */
 .community-links {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 6px;
-    margin: 0 16px 16px;
-}
-
-.community-links a,
-.community-links a:visited {
     display: flex;
-    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    margin: 0;
+    padding: 0 8px 8px;
+    background: var(--mint-header);
+}
+.community-links a, .community-links a:visited {
+    display: flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
-    padding: 10px 4px;
-    color: var(--color-brand-content);
-    border: 1px solid var(--color-background-border);
-    border-radius: 6px;
-    font-size: 0.75rem;
-    font-weight: 500;
-    text-decoration: none;
-    transition: background-color 0.2s, border-color 0.2s;
-}
-
-.community-links a:hover {
-    background: var(--color-sidebar-item-background--hover);
-    border-color: var(--color-brand-content);
+    flex: 1;
+    padding: 7px 4px;
+    color: #fff;
+    font-size: .8rem;
     text-decoration: none;
 }
-
-.community-links a:focus-visible {
-    outline: 2px solid var(--color-brand-content);
-    outline-offset: 2px;
-}
-
+.community-links a:hover { background: #ffffff18; }
 .community-links svg {
-    width: 20px;
-    height: 20px;
+    width: 16px;
+    height: 16px;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.5;
     stroke-linecap: round;
     stroke-linejoin: round;
 }
-
-
-/* Glossary alphabetical headings */
-#glosar-de-termeni > section > h2 {
-    font-size: 1.375rem;
-    font-weight: 600;
-    color: var(--color-brand-primary);
-    margin-top: 1.5rem;
-    margin-bottom: 0.75rem;
+.sidebar-search-container {
+    --color-sidebar-search-text: #333;
+    --color-sidebar-search-background: #fff;
+    --color-sidebar-search-background--focus: #fff;
+    --color-sidebar-search-border: #fff;
+    --color-sidebar-search-icon: #666;
+    margin: 0;
+    padding: 0 14px 14px;
+    background: var(--mint-header);
+    border: 0;
 }
-/* Glossary terms */
-#glosar-de-termeni dl.glossary > dt {
-    font-weight: 600;
+.sidebar-search-container::before { display: none; }
+.sidebar-search {
+    width: 100%;
+    min-height: 32px;
+    box-sizing: border-box;
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    background: #fff;
+    color: #333;
+    font-size: .85rem;
+}
+.sidebar-search::placeholder { color: #666; opacity: 1; }
+.sidebar-drawer a:focus-visible, .sidebar-search:focus-visible {
+    outline: 2px solid #a9c7a1;
+    outline-offset: -2px;
+}
+
+/* 4. Compact hierarchical navigation */
+.sidebar-tree {
+    margin: 0;
+    padding: 8px 0 20px;
+    font-size: .875rem;
+    line-height: 1.4;
+}
+.sidebar-tree .caption {
+    margin: 14px 0 4px;
+    padding: 0 18px;
+    color: var(--mint-nav-caption);
+    font-size: .75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.sidebar-tree ul { margin: 0; padding: 0; }
+.sidebar-tree li { margin: 0; }
+.sidebar-tree .reference {
+    display: block;
+    padding: 7px 18px;
+    color: var(--mint-nav-text);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.sidebar-tree li.has-children > .reference { padding-right: 38px; }
+.sidebar-tree .reference:hover { background: var(--mint-nav-hover); }
+.sidebar-tree li.current-page > .reference,
+.sidebar-tree li > a.current {
+    background: var(--mint-nav-active);
+    color: var(--mint-nav-active-text);
+    font-weight: 700;
+}
+.sidebar-tree li.current > ul { background: var(--mint-nav-nested); }
+.sidebar-tree li.current > ul .reference { color: var(--mint-nav-nested-text); }
+.sidebar-tree li.current > ul .reference:hover { background: var(--mint-nav-active); color: var(--mint-nav-active-text); }
+.sidebar-tree li.current > ul a.current { background: var(--mint-nav-active); color: var(--mint-nav-active-text); }
+.sidebar-tree li li > .reference { padding-left: 30px; }
+.sidebar-tree li li li > .reference { padding-left: 42px; }
+.sidebar-tree li li li li > .reference { padding-left: 54px; }
+.sidebar-tree .toctree-checkbox ~ label { color: inherit; }
+
+/* 5. Reading area */
+.main { background: var(--mint-canvas); }
+.content {
+    min-width: 0;
+    background: var(--mint-paper);
+    color: var(--color-foreground-primary);
+    line-height: 1.65;
+}
+.content h1, .content h2, .content h3, .content h4, .content h5, .content h6 {
+    color: var(--mint-heading);
+    line-height: 1.3;
+}
+.content h1 { font-size: 1.85rem; }
+.content h2 { font-size: 1.45rem; }
+.content h3 { font-size: 1.2rem; }
+.content img { max-width: 100%; height: auto; }
+.content a { text-underline-offset: 2px; }
+.content .related-pages { border-top: 1px solid var(--color-background-border); padding-top: 16px; }
+
+/* 6. Desktop layout — single reading column and native mobile navigation */
+@media (min-width: 82em) {
+    .page { display: flex; max-width: none; margin: 0; }
+    .sidebar-drawer { flex: 0 0 300px; width: 300px; min-width: 300px; }
+    .sidebar-container { width: 100%; max-width: none; }
+    .main { flex: 1; min-width: 0; justify-content: flex-start; }
+    .content { flex: 0 1 800px; width: 100%; max-width: 800px; margin: 0; box-sizing: border-box; padding: 28px 44px; min-height: 100vh; }
+    /* Keep the native page contents available in Furo's right drawer. */
+    .toc-drawer { background: var(--mint-canvas); }
+}
+@media (max-width: 47.99em) {
+    .content { padding-left: 20px; padding-right: 20px; }
+    .content h1 { font-size: 1.65rem; }
 }
