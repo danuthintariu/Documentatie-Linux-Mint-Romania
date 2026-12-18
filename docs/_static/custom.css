@@ -208,16 +208,31 @@ body[data-theme="dark"] {
     color: var(--color-foreground-primary);
     line-height: 1.65;
 }
+.content article { font-size: .9375rem; line-height: 1.6; }
 .content h1, .content h2, .content h3, .content h4, .content h5, .content h6 {
     color: var(--mint-heading);
     line-height: 1.3;
 }
-.content h1 { font-size: 1.85rem; }
-.content h2 { font-size: 1.45rem; }
-.content h3 { font-size: 1.2rem; }
+.content h1 { font-size: 1.75rem; }
+.content h2 { font-size: 1.375rem; }
+.content h3 { font-size: 1.125rem; }
 .content img { max-width: 100%; height: auto; }
 .content a { text-underline-offset: 2px; }
 .content .related-pages { border-top: 1px solid var(--color-background-border); padding-top: 16px; }
+
+/* Article contents — distinguish section captions from navigation links. */
+.content article .toctree-wrapper p.caption {
+    margin: 1.35rem 0 .6rem;
+    color: var(--mint-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-transform: none;
+}
+.content article .toctree-wrapper ul { font-size: .875rem; }
+.content article .toctree-wrapper a.reference.internal { text-decoration: none; }
+.content article .toctree-wrapper a.reference.internal:hover,
+.content article .toctree-wrapper a.reference.internal:focus-visible { text-decoration: underline; }
 
 /* 6. Desktop layout — single reading column and native mobile navigation */
 @media (min-width: 82em) {
@@ -232,4 +247,6 @@ body[data-theme="dark"] {
 @media (max-width: 47.99em) {
     .content { padding-left: 20px; padding-right: 20px; }
     .content h1 { font-size: 1.65rem; }
+    .content article { font-size: 1rem; }
+    .content article .toctree-wrapper ul { font-size: .9375rem; }
 }
