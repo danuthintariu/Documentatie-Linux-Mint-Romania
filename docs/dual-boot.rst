@@ -36,15 +36,36 @@ Nu modificați fișierele de pe partițiile Windows cât timp Windows este în h
 4. Instalați Linux Mint
 -----------------------
 
-Porniți calculatorul de pe stick conform :doc:`ghidului de creare a stickului USB <usb>` și deschideți instalatorul. La alegerea tipului de instalare, căutați opțiunea de instalare alături de Windows. Verificați discul și spațiul propus. Dacă vi se oferă un control pentru ajustarea dimensiunii partițiilor, asigurați-vă că Windows rămâne cu suficient spațiu.
+Porniți calculatorul de pe stick conform :doc:`ghidului de creare a stickului USB <usb>` și deschideți instalatorul. Procedura diferă în funcție de versiune.
+
+Linux Mint 27 – Live Installer
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+După configurarea limbii, fusului orar, a tastaturii și a contului, alegeți **Partiționare manuală** (Manual Partitioning). Live Installer nu redimensionează automat partițiile existente. Folosiți spațiul nealocat pregătit la pasul 2.
+
+* Identificați discul și creați partiția Linux Mint în spațiul destinat, de preferat ext4, montată în ``/``.
+* În modul UEFI, reutilizați partiția EFI Windows, cu punctul de montare ``/boot/efi``, fără formatare.
+* Nu modificați partițiile Windows, cele de recuperare sau datele ce trebuie păstrate.
+* Verificați opțiunile GRUB și rezumatul final, inclusiv operațiunile de formatare. Dacă nu identificați sigur destinația, opriți-vă și cereți ajutor.
+
+.. warning::
+
+   Nu selectați Instalare automată (Automated Installation) pe un disc cu Windows sau date de păstrat: opțiunea șterge întregul disc ales.
+
+Consultați :ref:`instalare-live-27` și :ref:`instalare-partitionare-27`. După finalizarea instalării, continuați direct la pasul 5 al acestui articol. Procedura a fost revizuită pe baza `ghidului oficial <https://linuxmint-installation-guide.readthedocs.io/en/latest/install.html>`_, nu testată integral pe o configurație cu Windows.
+
+Linux Mint 22.x – Ubiquity
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+La alegerea tipului de instalare, căutați opțiunea de instalare alături de Windows. Verificați discul și spațiul propus. Dacă vi se oferă un control pentru ajustarea dimensiunii partițiilor, asigurați-vă că Windows rămâne cu suficient spațiu.
 
 .. warning::
 
    Nu selectați Șterge discul și instalează Linux Mint (Erase disk and install Linux Mint). Această opțiune șterge discul selectat, inclusiv Windows dacă se află pe acesta. Dacă instalatorul nu identifică Windows sau nu oferă o alegere clară, anulați și cereți ajutor pe forum. Nu încercați partiționarea manuală fără identificarea sigură a tuturor partițiilor.
 
-Dacă opțiunea automată nu apare, partiționarea manuală este posibilă doar după identificarea sigură a zonei nealocate și a partiției EFI existente. În acest caz consultați explicațiile din :doc:`ghidul de instalare <instalare>`. Partiția de sistem (ext4, cu punctul de montare ``/``) trebuie creată în spațiul destinat Linux Mint; partiția EFI Windows se poate reutiliza fără formatare. Nu formatați partițiile NTFS, de recuperare sau EFI existente.
+Dacă opțiunea automată nu apare, partiționarea manuală este posibilă doar după identificarea sigură a zonei nealocate și a partiției EFI existente. În acest caz consultați explicațiile pentru versiunea 22.x din :ref:`instalare-22`. Partiția de sistem (ext4, cu punctul de montare ``/``) trebuie creată în spațiul destinat Linux Mint; partiția EFI Windows se poate reutiliza fără formatare. Nu formatați partițiile NTFS, de recuperare sau EFI existente.
 
-Continuați cu configurarea contului și finalizarea conform :doc:`ghidului de instalare <instalare>`.
+Continuați cu configurarea contului și finalizarea conform :ref:`instalare-22`.
 
 5. Verificați ambele sisteme
 ----------------------------

@@ -27,17 +27,17 @@ De exemplu:
 
 .. code-block:: text
 
-   linuxmint-22.3-cinnamon-64bit.iso
+   linuxmint-27-cinnamon-64bit.iso
 
 Componentele acestui nume au următoarele semnificații:
 
 * ``linuxmint`` — numele distribuției Linux.
-* ``22.3`` — versiunea sistemului de operare.
+* ``27`` — versiunea sistemului de operare.
 * ``cinnamon`` — ediția Linux Mint, care utilizează mediul desktop Cinnamon.
 * ``64bit`` — arhitectura pe 64 de biți.
 * ``.iso`` — extensia fișierului imagine.
 
-Numele fișierului poate fi diferit în funcție de versiunea și ediția descărcată.
+Numele fișierului este un exemplu și diferă în funcție de versiunea și ediția descărcată. Folosiți întotdeauna numele exact al fișierului dumneavoastră în comenzile de verificare.
 
 Așteptați finalizarea descărcării înainte de a continua. Dacă browserul indică faptul că descărcarea este încă în curs, fișierul nu este pregătit pentru utilizare.
 
@@ -73,6 +73,6 @@ Lista completă a serverelor de descărcare pentru edițiile Linux Mint bazate p
 Ce urmează?
 -----------
 
-După finalizarea descărcării, verificați integritatea și autenticității imaginii ISO înainte de a o utiliza pentru instalarea sistemului de operare.
+După finalizarea descărcării, verificați integritatea și autenticitatea imaginii ISO înainte de a o utiliza pentru instalarea sistemului de operare.
 
 Continuați cu :doc:`verificarea imaginii ISO <verificare>`, apoi cu :doc:`crearea stickului USB de instalare <usb>`.
