@@ -58,3 +58,9 @@ def write_site_metadata(app, exception):
 
 def setup(app):
     app.connect('build-finished', write_site_metadata)
+
+
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+extensions.append('canonical_home')
