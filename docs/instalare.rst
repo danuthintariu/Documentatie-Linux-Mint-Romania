@@ -5,7 +5,9 @@ Acest ghid vă conduce de la pornirea calculatorului de pe stickul USB până la
 
 Veți avea nevoie de stickul pregătit conform :doc:`ghidului de creare a stickului USB <usb>`, de o copie de rezervă verificată și de acces la calculator pe durata instalării. Consultați articolul „:doc:`pregatire`” înainte de orice modificare a discului.
 
-Capturile de ecran sunt exemple în limba engleză, realizate cu versiuni diferite ale distribuției. Ordinea și denumirile ecranelor pot varia; urmați instrucțiunile pentru ecranul care apare efectiv, nu setările selectate în captură.
+.. important::
+
+   Linux Mint 27 „Adrien” folosește Live Installer, în locul programului Ubiquity din seria 22.x. După pornirea sesiunii live, urmați secțiunea :ref:`instalare-live-27` pentru versiunea 27 sau pașii pentru 22.x din secțiunea :ref:`instalare-22`. Capturile vechi aparțin instalatorului anterior. Pentru ecranele actuale ale Live Installer consultați `ghidul oficial de instalare <https://linuxmint-installation-guide.readthedocs.io/en/latest/install.html>`_.
 
 1. Porniți sistemul de pe stick
 -------------------------------
@@ -16,7 +18,7 @@ Introduceți stickul și deschideți meniul de pornire al calculatorului, apoi a
    :alt: Desktopul Cinnamon în sesiunea live
    :align: center
 
-   Desktopul Cinnamon în sesiunea live.
+   Desktopul Cinnamon în sesiunea live (captură ilustrativă).
 
 Testați tastatura, touchpadul (suprafața tactilă a laptopului), conexiunea la internet, sunetul și afișajul. Deschideți un browser pentru a verifica accesul la internet. Dacă apar probleme importante, rezolvați-le înainte de instalare. Modificările făcute în această sesiune nu sunt păstrate în mod normal după repornire. Nu salvați aici singura copie a unui document.
 
@@ -24,8 +26,52 @@ Sesiunea live este mai lentă decât sistemul instalat și unele instrumente, de
 
 Când sunteți gata să începeți, faceți dublu clic pe pictograma **Instalare Linux Mint** (Install Linux Mint) de pe desktop.
 
+.. _instalare-live-27:
+
+Linux Mint 27 – Live Installer
+------------------------------
+
+Live Installer este programul de instalare utilizat și în LMDE. Ordinea ecranelor diferă de cea din Linux Mint 22.x. Pașii de mai jos sunt revizuiți pe baza ghidului oficial; interfața în limba română nu a fost verificată integral printr-o instalare practică.
+
+1. Porniți asistentul de instalare (Let's go!).
+2. Selectați limba interfeței și țara ale cărei convenții regionale doriți să le folosiți pentru date, numere și monedă.
+3. Alegeți fusul orar corespunzător; pentru România, București (Bucharest).
+4. Selectați dispunerea fizică a tastaturii și verificați-o în câmpul de test. Dacă folosiți o tastatură britanică, puteți păstra English (UK), chiar cu interfața în română.
+5. Completați numele afișat, numele calculatorului, numele de utilizator și parola. Alegeți un nume de utilizator cu litere mici, fără spații sau diacritice. Folosiți o parolă lungă, formată din caractere disponibile și pe tastatura americană (en_US). Păstrați autentificarea cu parolă; dacă activați criptarea directorului personal, protejați datele de recuperare.
+6. Alegeți tipul de instalare, conform secțiunii următoare.
+7. Verificați opțiunile avansate. Într-o instalare obișnuită, păstrați valorile implicite pentru meniul de pornire GRUB și fișierul swap. Criptarea partiției de sistem este disponibilă în instalarea automată; alegeți o parolă de criptare pe care o puteți introduce și cu dispunerea en_US. Păstrați-o în siguranță.
+8. Citiți rezumatul final. Verificați discul, partițiile și operațiunile de formatare. Numai după ce v-ați asigurat că operațiunile sunt corecte, porniți instalarea. Mențineți calculatorul alimentat și nu întrerupeți procesul.
+9. După confirmarea finalizării, acceptați repornirea. Scoateți stickul USB când vi se cere și verificați că sistemul instalat pornește de pe discul intern.
+
+.. _instalare-partitionare-27:
+
+Alegerea discului și a tipului de instalare
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* **Instalare automată** (Automated Installation): utilizați-o numai pentru un disc destinat exclusiv Linux Mint, de pe care toate datele pot fi șterse. Selectați dispozitivul după model și capacitate.
+* **Partiționare manuală** (Manual Partitioning): utilizați-o dacă păstrați un alt sistem de operare, dacă doriți să controlați partițiile sau dacă reutilizați partiții existente. În cazul instalării lângă Windows, pregătiți mai întâi spațiul conform :doc:`dual-boot`.
+
+.. warning::
+
+   Instalarea automată șterge întregul disc selectat. Live Installer nu redimensionează automat partițiile existente. Dacă păstrați Windows pe același disc, nu confirmați instalarea automată. O copie de rezervă verificată este obligatorie înainte de modificarea partițiilor.
+
+La partiționare manuală, identificați zona nealocată pe discul corect. Folosiți opțiunea de editare a partiției (Edit) pentru a configura punctul de montare și formatarea. Linux Mint are nevoie de o partiție de sistem, de preferat ext4, montată în ``/``; rezervați suficient spațiu (de exemplu 100 GB, dacă este disponibil).
+
+Pe un calculator pornit în UEFI este necesară și o partiție EFI (FAT32) montată la ``/boot/efi``. Dacă există deja o partiție EFI Windows funcțională, reutilizați-o fără formatare. Puteți utiliza un fișier swap; o partiție swap separată nu este obligatorie. Dacă spațiul este neclar ori operațiunile propuse implică partițiile pe care doriți să le păstrați, opriți instalarea și cereți ajutor.
+
+Live Installer oferă acces la GParted pentru lucrul cu partițiile. Pentru un Windows existent este preferabilă pregătirea și reducerea volumului din Windows, înainte de pornirea instalatorului. Consultați explicațiile pentru tipul de instalare și partiționare din `ghidul oficial <https://linuxmint-installation-guide.readthedocs.io/en/latest/install.html>`_.
+
+După repornire, autentificați-vă cu noul cont, verificați accesul la datele păstrate și continuați cu :doc:`primii-pasi`. Pentru particularitățile versiunii consultați `notele de lansare Linux Mint 27 <https://linuxmint.com/rel_adrien.php>`_. Nu mai parcurgeți pașii de instalare pentru seria 22.x.
+
+.. _instalare-22:
+
+Linux Mint 22.x – instalarea cu Ubiquity
+----------------------------------------
+
+Pașii 2–6 și capturile de mai jos sunt destinate instalatorului Ubiquity utilizat în Linux Mint 22.x. Capturile sunt ilustrative, în limba engleză; urmați ecranul efectiv, nu setările selectate în captură.
+
 2. Alegeți limba și tastatura
------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Selectați **Română** în lista de limbi (în engleză, Romanian), apoi apăsați **Continuă** (Continue). Aceasta stabilește limba preferată pentru sistem și pentru aplicațiile care oferă traduceri.
 
@@ -44,7 +90,7 @@ La ecranul de configurare a tastaturii, selectați dispunerea corespunzătoare t
    Alegerea și testarea dispunerii tastelor.
 
 3. Configurați conexiunea și codecurile
----------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Dacă instalatorul oferă conectarea la o rețea Wi-Fi, selectați rețeaua proprie, introduceți parola și confirmați. Dacă folosiți cablu, conexiunea poate fi deja activă. Instalarea de bază se poate face și fără internet; unele componente vor trebui instalate ulterior.
 
@@ -63,7 +109,7 @@ Codecurile multimedia permit redarea unor formate audio și video suplimentare. 
    Opțiunea de instalare a codecurilor multimedia.
 
 4. Alegeți unde instalați sistemul
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Aceasta este etapa cu cel mai mare risc pentru date. Citiți integral opțiunile disponibile. Există trei situații obișnuite:
 
@@ -86,7 +132,7 @@ Dacă instalați pe un disc gol sau pe unul care poate fi șters, selectați dis
 Opțiunea de criptare a întregului disc poate apărea în setările avansate ale instalatorului. Aceasta protejează datele când calculatorul este oprit; la pornire vi se poate cere o parolă înainte de autentificarea în sistem. În unele versiuni, tastatura poate fi încă în dispunerea americană a tastelor (en_US) în acel moment, iar unele configurații cu drivere NVIDIA pot necesita pași suplimentari, în funcție de versiune. Dacă activați criptarea, păstrați parola sau cheia de recuperare într-un loc sigur, verificați tastatura și înțelegeți cum veți accesa copiile de rezervă. Dacă pierdeți parola sau cheia necesară decriptării, datele criptate pot deveni inaccesibile. Nu toate versiunile oferă aceleași opțiuni.
 
 Partiționarea manuală: opțiunea Altceva
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Un disc fizic (SSD sau HDD) poate fi împărțit în mai multe partiții. O partiție este o zonă de stocare, iar sistemul de fișiere stabilește cum sunt organizate datele în acea zonă. În Linux, punctul de montare este directorul prin care accesați conținutul unei partiții.
 
@@ -99,12 +145,12 @@ Alegeți **Altceva** (Something else) dacă doriți să stabiliți personal part
    Exemplu de ecran pentru partiționare manuală. Nu copiați numele discurilor din imagine.
 
 Identificarea discului
-^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""
 
 În listă pot apărea nume precum ``/dev/sda`` (un disc SATA) sau ``/dev/nvme0n1`` (un SSD NVMe). Partițiile lor pot apărea ca ``/dev/sda1`` ori ``/dev/nvme0n1p1``. Aceste nume sunt exemple, nu nume valabile pe toate calculatoarele. Comparați modelul și capacitatea din aplicația Discuri, conform :doc:`ghidului de pregătire a calculatorului <pregatire>`. Dacă discul conține Windows, nu ștergeți partițiile acestuia.
 
 Partiția de sistem (partiția rădăcină)
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""""""""""""""""""
 
 Linux Mint trebuie să aibă o partiție montată în ``/``. Acest simbol desemnează rădăcina sistemului de fișiere, nu directorul personal al administratorului.
 
@@ -120,24 +166,24 @@ Linux Mint trebuie să aibă o partiție montată în ``/``. Acest simbol desemn
    Exemplu de configurare a partiției de sistem.
 
 Partiția de pornire EFI
-^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""
 
 Pe un calculator pornit în modul UEFI este necesară și o partiție de sistem EFI (ESP). Pentru un disc gol cu tabel GPT, puteți crea o partiție FAT32 de aproximativ 512 MB și o puteți marca drept EFI System Partition. Instalatorul o utilizează pentru ``/boot/efi``. În funcție de interfață, tipul EFI poate stabili automat punctul de montare. Dacă există deja o partiție EFI funcțională pe care o folosește Windows, selectați-o pentru reutilizare fără formatare. În modul BIOS tradițional, regulile sunt diferite: un disc cu tabel de partiții GPT poate necesita o partiție mică de tip BIOS Boot. Dacă nu cunoașteți modul de pornire, preferați instalarea automată sau solicitați ajutor.
 
 Partiția pentru date personale
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""""""""
 
 Directorul ``/home`` conține fișierele și setările fiecărui utilizator. Dacă doriți, creați o partiție ext4 separată și alegeți ``/home`` ca punct de montare. Alocați-i spațiul necesar documentelor, fotografiilor și descărcărilor. Dacă nu creați această partiție, directorul personal se va afla pe partiția ``/`` și sistemul va funcționa normal.
 
 La o reinstalare, o partiție ``/home`` existentă poate fi reutilizată fără formatare. Faceți întotdeauna o copie de rezervă înainte, chiar dacă intenționați să păstrați datele.
 
 Spațiul swap
-^^^^^^^^^^^^
+""""""""""""
 
 Swap este spațiu pe disc folosit ca rezervă pentru memorie și, în anumite configurații, pentru hibernare. Poate fi un fișier de swap în sistem sau o partiție dedicată (tipul zonă swap (swap area), fără punct de montare). Dacă preferați o partiție dedicată, o valoare orientativă este dimensiunea memoriei RAM. Pentru o instalare care folosește un fișier swap, partiția separată nu este obligatorie. Hibernarea necesită spațiu suficient și configurare compatibilă; simpla creare a swap-ului nu activează automat hibernarea.
 
 Exemplu pentru un SSD gol de 500 GB, în UEFI
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""""""""""""""""""""
 
 .. list-table:: Exemplu orientativ, fără Windows și fără date de păstrat
    :header-rows: 1
@@ -168,7 +214,7 @@ Exemplul nu trebuie aplicat unui disc care conține Windows sau date importante.
 Apăsați butonul de continuare numai după ce ați verificat discul. Dacă apare un rezumat al partițiilor care urmează să fie modificate, verificați fiecare operațiune. Dacă o partiție pe care doriți să o păstrați apare marcată pentru formatare, anulați.
 
 5. Configurați fusul orar și contul de utilizator
--------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Alegeți fusul orar pentru locul unde folosiți calculatorul. Pentru România selectați București (Bucharest). Dacă locuiți în altă țară, selectați fusul orar corespunzător. Verificați din nou tastatura dacă instalatorul vă solicită acest lucru.
 
@@ -194,7 +240,7 @@ Alegeți autentificarea cu parolă, în special dacă folosiți un laptop sau un
    Formularul pentru configurarea contului de utilizator.
 
 6. Finalizați instalarea
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Instalatorul copiază fișierele și configurează sistemul. Mențineți laptopul conectat la alimentare și nu scoateți stickul în această etapă. Dacă bara de progres pare să se oprească temporar, așteptați; dacă apare o eroare, notați mesajul exact.
 
@@ -221,7 +267,15 @@ Continuați cu articolul „:doc:`primii-pasi`”. Dacă nu reușiți să porni�
 Instalarea pentru altă persoană (OEM)
 -------------------------------------
 
-Dacă pregătiți un calculator pentru vânzare sau pentru alt utilizator, iar meniul stickului oferă **Instalare OEM** (OEM install), puteți lăsa crearea contului de utilizator în sarcina viitorului proprietar. Pentru calculatorul propriu, folosiți instalarea normală.
+Pentru calculatorul propriu, folosiți instalarea normală. Dacă pregătiți un calculator pentru altcineva, procedura OEM permite ca viitorul proprietar să își configureze singur contul.
+
+Linux Mint 27
+~~~~~~~~~~~~~
+
+Porniți ISO-ul în modul OEM și instalați sistemul cu Live Installer, fără să creați contul viitorului proprietar. După repornire apare asistentul de configurare inițială (Initial Setup), destinat proprietarului. Nu porniți asistentul în locul său. Pentru personalizarea sistemului înainte de predare, consultați secțiunea OEM din `notele oficiale Linux Mint 27 <https://linuxmint.com/rel_adrien.php>`__.
+
+Linux Mint 22.x
+~~~~~~~~~~~~~~~
 
 1. Porniți calculatorul de pe stick în modul OEM și instalați Linux Mint pe discul destinat.
 2. După repornire, intrați în contul temporar și configurați numai setările necesare.

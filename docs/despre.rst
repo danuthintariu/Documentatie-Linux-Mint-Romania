@@ -3,12 +3,14 @@ Despre proiect și surse
 
 Această documentație este un proiect al comunității `Linux Mint România <https://linux-mint.ro/>`_. Scopul său este de a explica în limba română instalarea, configurarea și utilizarea Linux Mint. Nu este documentația oficială Linux Mint, iar proiectul este independent de echipa care dezvoltă distribuția.
 
-Ghidurile generale vizează în principal edițiile bazate pe Ubuntu, cu seria Linux Mint 22.x și versiunea 22.3 drept referință editorială. Pentru Linux Mint Debian Edition consultați :doc:`lmde`. Capturile sunt ilustrative și pot proveni din alte versiuni sau pot afișa interfața în engleză. Pentru ajutor în limba română folosiți `forumul comunității <https://forums.linux-mint.ro/>`_.
+Ghidurile generale vizează edițiile Linux Mint bazate pe Ubuntu. Procedurile comune sunt descrise independent de versiune; acolo unde apar diferențe, versiunea și instrumentul aplicabile sunt identificate explicit. Pentru Linux Mint Debian Edition consultați :doc:`lmde`. Capturile sunt ilustrative și pot proveni din alte versiuni sau pot afișa interfața în engleză. Pentru ajutor în limba română folosiți `forumul comunității <https://forums.linux-mint.ro/>`_.
 
 Versiuni și stadiul verificării
 -------------------------------
 
-Referințele documentare pentru edițiile standard au fost revizuite pentru Linux Mint 22.x (exemple din 22.3), iar cele pentru LMDE pentru LMDE 7. Aceasta nu este o declarație de testare practică. În această revizie nu au fost executate toate procedurile într-o mașină virtuală sau pe un calculator fizic. Exemplele pot diferi în alte versiuni. Când o procedură este testată practic de un contributor, în articol trebuie menționate versiunea, ediția, data și rezultatul verificării.
+Referințele generale și capturile existente au fost revizuite pentru Linux Mint 22.x (exemple din 22.3), iar cele pentru LMDE pentru LMDE 7. La 18 decembrie 2026 au fost adăugate informațiile documentare pentru Live Installer din Linux Mint 27 „Adrien”, instalarea alături de Windows și calea oficială de actualizare de la 22.3 la 27. Exemplele de nume de fișiere ISO au fost actualizate. Instrucțiunile pentru instalatorul anterior rămân disponibile separat.
+
+Aceasta nu este o declarație de testare practică. În această revizie nu au fost executate toate procedurile într-o mașină virtuală sau pe un calculator fizic. Capturile instalatorului anterior sunt marcate ca atare; ghidul oficial oferă imagini ale interfeței Live Installer. Când o procedură este testată practic de un contributor, în articol trebuie menționate versiunea, ediția, data și rezultatul verificării.
 
 Denumirile pentru Administrator de actualizări și Administrator drivere au fost confruntate cu fișierele românești oficiale de traducere disponibile la 30 noiembrie 2026. Alte denumiri necesită verificare în interfața versiunii instalate.
 
@@ -31,11 +33,12 @@ Sursele de mai jos sunt păstrate pentru verificare și actualizare de către ed
 * `Verificarea imaginii ISO <https://linuxmint-installation-guide.readthedocs.io/en/latest/verify.html>`_
 * `Administratorul de actualizări <https://linuxmint-user-guide.readthedocs.io/en/latest/mintupdate.html>`_
 * `Căile de actualizare <https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade.html>`_
+* `Actualizarea majoră de la 22.3 la 27 <https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-27.html>`_
 * `Actualizarea majoră de la 21.3 la 22 <https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-22.html>`_
 * `Anunțul actualizării la 22.3 <https://blog.linuxmint.com/?p=4980>`_
-
 * `Cerințe de sistem Linux Mint <https://linuxmint.com/faq.php>`_
 * `Ghid oficial de instalare (ediții, USB, pornire, instalare și partiționare) <https://linuxmint-installation-guide.readthedocs.io/en/latest/>`_
+* `Instalarea cu Live Installer <https://linuxmint-installation-guide.readthedocs.io/en/latest/install.html>`_
 * `Ghid oficial de utilizare (drivere, Snap, Bluetooth și GRUB) <https://linuxmint-user-guide.readthedocs.io/en/latest/>`_
 * `Traducerea oficială mintupdate (română) <https://raw.githubusercontent.com/linuxmint/mintupdate/master/po/mintupdate-ro.po>`_
 * `Traducerea oficială mintdrivers (română) <https://raw.githubusercontent.com/linuxmint/mintdrivers/master/po/mintdrivers-ro.po>`_
@@ -43,6 +46,8 @@ Sursele de mai jos sunt păstrate pentru verificare și actualizare de către ed
 * `Actualizarea la LMDE 7 <https://blog.linuxmint.com/?p=4923>`_
 * `Documentația GnuPG <https://gnupg.org/documentation/>`_
 * `Notele versiunii Linux Mint 22.3 <https://linuxmint.com/rel_zena.php>`_
+* `Notele versiunii Linux Mint 27 <https://linuxmint.com/rel_adrien.php>`_
+* `Noutățile Linux Mint 27 <https://linuxmint.com/rel_adrien_whatsnew.php>`_
 
 Pentru ghidurile practice care nu au un articol oficial echivalent, explicațiile sunt redactate ca material comunitar și trebuie actualizate în funcție de versiune. Pentru opțiunile importante, indicăm mai întâi denumirea sau explicația în română, apoi denumirea în engleză, dacă este utilă. Traducerea exactă din interfață poate varia în funcție de ediție și versiune.
 

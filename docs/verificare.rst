@@ -18,7 +18,7 @@ Metoda simplă, dacă aveți deja Linux Mint
 
 Faceți clic dreapta pe fișierul ISO în managerul de fișiere și alegeți **Verifică** (Verify), dacă opțiunea este disponibilă. Instrumentul integrat verifică integritatea și autenticitatea imaginii. Se poate porni și dintr-un terminal deschis în directorul imaginii::
 
-   mint-iso-verify linuxmint-22.3-cinnamon-64bit.iso
+   mint-iso-verify linuxmint-27-cinnamon-64bit.iso
 
 Numele imaginii este doar un exemplu. Înlocuiți-l cu numele complet al fișierului descărcat. Dacă aveți spații în nume, puneți-l între ghilimele. Așteptați confirmarea ambelor verificări.
 
@@ -92,15 +92,15 @@ Mesajul de mai sus, luat singur, nu dovedește identitatea semnatarului. Verific
 
 Pe Linux::
 
-   sha256sum -b linuxmint-22.3-cinnamon-64bit.iso
+   sha256sum -b linuxmint-27-cinnamon-64bit.iso
 
 Pe Windows, în PowerShell::
 
-   Get-FileHash -Algorithm SHA256 -Path .\linuxmint-22.3-cinnamon-64bit.iso
+   Get-FileHash -Algorithm SHA256 -Path .\linuxmint-27-cinnamon-64bit.iso
 
 Pe macOS::
 
-   shasum -a 256 linuxmint-22.3-cinnamon-64bit.iso
+   shasum -a 256 linuxmint-27-cinnamon-64bit.iso
 
 Înlocuiți numele din exemplu cu numele exact al fișierului descărcat. Calculul poate dura, fiind vorba de un fișier de câțiva GB. Deschideți lista ``sha256sum.txt`` într-un editor text și găsiți rândul cu exact același nume de fișier. Comparați toate cele 64 de caractere ale valorii calculate cu cele din listă; literele mari și mici sunt echivalente aici. Valorile trebuie să coincidă integral.
 
@@ -110,7 +110,7 @@ Pe Linux puteți folosi și verificarea automată a listei::
 
 În acest caz, rezultatul trebuie să conțină explicit numele ISO și ``OK``. Absența fișierului din rezultat nu reprezintă o verificare reușită. De exemplu, pentru imaginea folosită în comenzile de mai sus, rezultatul așteptat este::
 
-   linuxmint-22.3-cinnamon-64bit.iso: OK
+   linuxmint-27-cinnamon-64bit.iso: OK
 
 5. Interpretați rezultatul
 --------------------------
