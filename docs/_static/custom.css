@@ -133,7 +133,7 @@ body[data-theme="dark"] {
 .sidebar-search-container {
     --color-sidebar-search-text: #333;
     --color-sidebar-search-background: #fff;
-    --color-sidebar-search-background--focus: #fff;
+    --color-sidebar-search-background--focus: var(--mint-header);
     --color-sidebar-search-border: #fff;
     --color-sidebar-search-icon: #666;
     margin: 0;
